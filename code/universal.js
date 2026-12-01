@@ -316,6 +316,7 @@ const OldPages = [
   "OldIndex",
   "OldAI",
   "OldESP-32",
+  "OldNotes",
 ];
 
 let allOldVisited = OldPages.every(key => localStorage.getItem(key));
@@ -432,6 +433,7 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("OldIndex", "true");
     localStorage.setItem("OldAI", "true");
     localStorage.setItem("OldESP-32", "true");
+    localStorage.setItem("OldNotes", "true");
     localStorage.setItem("gamblingVisits", "true");
     localStorage.setItem("visited_codingsprint_project", "true");
     localStorage.setItem("visited_projects_index", "true");
