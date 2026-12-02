@@ -99,7 +99,7 @@ document.addEventListener("keydown", (e) => {
 
   //Previous page
 
-  if (e.shiftKey && e.code === "Digit0") {
+  if (e.key === "Escape") {
     if (window.prev) {
       window.location.href = window.prev;
     }
