@@ -123,6 +123,7 @@ listEggs.forEach(egg => {
     localStorage.removeItem("OldAI");
     localStorage.removeItem("OldIndex");
     localStorage.removeItem("OldNotes");
+    localStorage.removeItem("OldBooks");
     localStorage.removeItem("count1");
     localStorage.removeItem("count2");
     localStorage.removeItem("count3");
