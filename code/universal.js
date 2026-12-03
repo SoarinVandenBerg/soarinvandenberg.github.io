@@ -296,20 +296,6 @@ const easterEggs = document.querySelectorAll('.egg a');
 });
 
 
-// Egg 15
-
-window.addEventListener("scroll", function() {
-const scrolledTo = window.scrollY + window.innerHeight;
-const pageHeight = document.documentElement.scrollHeight;
-
-if (scrolledTo >= pageHeight - 50) {
-  if (!localStorage.getItem("egg15_found")) {
-      openEggPopup("egg15_found");
-    }
-  }
-});
-
-
 // Egg 16
 
 const OldPages = [
@@ -375,6 +361,15 @@ if (allProjectsVisited && !localStorage.getItem("egg20_found")) {
   localStorage.setItem("popupReload", "egg20_found");
   location.reload();
 }
+
+window.addEventListener("scroll", function() {
+const scrolledTo = window.scrollY + window.innerHeight; 
+const pageHeight = document.documentElement.scrollHeight;
+
+if (scrolledTo >= pageHeight - 50) {
+  localStorage.setItem("all_books", "true");
+  }
+});
 
 
 
