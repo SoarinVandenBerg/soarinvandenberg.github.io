@@ -61,6 +61,16 @@
           document.getElementById("visitCount").innerText = count;
         });
       </script>
+      <script>
+        window.addEventListener("scroll", function() {
+        const scrolledTo = window.scrollY + window.innerHeight; 
+        const pageHeight = document.documentElement.scrollHeight;
+
+          if (scrolledTo >= pageHeight - 50) {
+            localStorage.setItem("read1", "true");
+          }
+        });
+      </script>
       <script src="code/egg-game.js"></script>
       <script src="code/offline.js"></script>
       <script src="code/universal.js"></script>
