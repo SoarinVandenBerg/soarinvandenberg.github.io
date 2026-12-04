@@ -1,4 +1,4 @@
-let totalEggs = 20;
+let totalEggs = 21;
 let foundEggs = 0;
 
 if (localStorage.getItem("egg1_found")) foundEggs++;
@@ -21,6 +21,7 @@ if (localStorage.getItem("egg17_found")) foundEggs++;
 if (localStorage.getItem("egg18_found")) foundEggs++;
 if (localStorage.getItem("egg19_found")) foundEggs++;
 if (localStorage.getItem("egg20_found")) foundEggs++;
+if (localStorage.getItem("egg21_found")) foundEggs++;
 
 if (foundEggs === 0) {
   document.getElementById("eggListHead").style.display = "none";
