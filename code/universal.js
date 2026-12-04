@@ -374,6 +374,8 @@ const allMainRead = [
   "read5",
   "read6",
   "read7",
+  "read8",
+  "read9",
 ];
 
 let allMainPagesRead = allMainRead.every(key => localStorage.getItem(key));
@@ -390,7 +392,7 @@ const scrolledTo = window.scrollY + window.innerHeight;
 const pageHeight = document.documentElement.scrollHeight;
 
   if (scrolledTo >= pageHeight - 50) {
-    localStorage.setItem("all_books", "true");
+    localStorage.setItem("read8", "true");
   }
 }); */
 
@@ -488,6 +490,8 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("read5", "true");
     localStorage.setItem("read6", "true");
     localStorage.setItem("read7", "true");
+    localStorage.setItem("read8", "true");
+    localStorage.setItem("read9", "true");
     
     location.reload();
 

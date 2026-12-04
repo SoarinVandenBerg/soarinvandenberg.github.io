@@ -44,7 +44,7 @@
     </p><br><p class="text">
       1. <a href="https://soarinvandenberg.ca/projects/ESP-32">ESP-32</a><br>
       2. <a href="https://soarinvandenberg.ca">This Website!</a><br>
-      3. <a href="https://www.thingiverse.com/thing:7350194">Knucklebones Board</a><br>
+      3. <a href="https://soarinvandenberg.ca/projects/codingsprint">About this!</a><br>
       4. <a href="https://www.thingiverse.com/thing:6916426">Ult. Tic Tac Toe</a><br>
       5. <a href="https://soarinvandenberg.ca/videos/searchengine">Video Finder</a><br>
       6. <a href="https://soarinvandenberg.ca/podcasts">Podcasts</a><br>
@@ -76,13 +76,23 @@
       Keyboard shortcuts
     <br><br></p><p class="text">
       -Type ROGUE to turn the site red!<br>
-      -Shift+0 goes back a page<br>
+      -Esc goes back a page<br>
       -Shift+1-9 go to the links in order on that page<br>
       -Shift+L makes links more visible<br>
     </p><br><br>
     <p class="text"><a href="https://soarinvandenberg.ca"><-- Exit</a></p>
       <script>
         localStorage.setItem("link14", "true");
+      </script>
+      <script>
+        window.addEventListener("scroll", function() {
+        const scrolledTo = window.scrollY + window.innerHeight; 
+        const pageHeight = document.documentElement.scrollHeight;
+
+          if (scrolledTo >= pageHeight - 50) {
+            localStorage.setItem("read9", "true");
+          }
+        })
       </script>
       <script src="code/offline.js"></script>
       <script src="code/universal.js"></script>

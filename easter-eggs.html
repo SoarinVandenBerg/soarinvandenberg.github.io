@@ -33,12 +33,22 @@
         <button class="popupbuttons" id="eggPopupNo">Close</button>
         <button class="popupbuttons" id="eggPopupYes">Go To Page</button>
       </div></div></div>
+      <script>
+        window.addEventListener("scroll", function() {
+        const scrolledTo = window.scrollY + window.innerHeight; 
+        const pageHeight = document.documentElement.scrollHeight;
+
+          if (scrolledTo >= pageHeight - 50) {
+            localStorage.setItem("read8", "true");
+          }
+        });
+      </script>
       <script src="code/offline.js"></script>
       <script src="code/universal.js"></script>
       <script src="code/shortcuts.js"></script>
+      <script src="code/easter-eggs.js"></script>
       <script>
         window.prev = "https://soarinvandenberg.ca/pages";
       </script>
-      <script src="code/easter-eggs.js"></script>
   </body>
 </html>
