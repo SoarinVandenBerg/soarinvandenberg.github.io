@@ -51,14 +51,12 @@ document.addEventListener("keydown", (e) => {
       if (humanPNG) humanPNG.src = redHuman;
       if (websiteIcon) websiteIcon.href = redIcon;
       if (flowchartPNG) flowchartPNG.src = redFlowchart;
-      if (batteryPNG) batteryPNG.src = redBattery;
     } else {
       localStorage.removeItem("rogueModeToggle");
       if (globeGif) globeGif.src = normalGlobe;
       if (humanPNG) humanPNG.src = normalHuman;
       if (websiteIcon) websiteIcon.href = normalIcon;
       if (flowchartPNG) flowchartPNG.src = normalFlowchart;
-      if (batteryPNG) batteryPNG.src = normalBattery;
     }
 
     window.location.reload();
