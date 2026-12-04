@@ -55,6 +55,7 @@ const listEggs = [
   { key: "egg18_found", text: "-Gambling addict! Press random 25 times!" },
   { key: "egg19_found", text: "-Free from Corporation Rim!" },
   { key: "egg20_found", text: "-Visit every project on the page!" },
+  { key: "egg21_found", text: "-Read the main pages!" },
 ]
 
 listEggs.forEach(egg => {
@@ -154,6 +155,14 @@ listEggs.forEach(egg => {
     localStorage.removeItem("link12");
     localStorage.removeItem("link13");
     localStorage.removeItem("link14");
+    localStorage.removeItem("read1");
+    localStorage.removeItem("read2");
+    localStorage.removeItem("read3");
+    localStorage.removeItem("read4");
+    localStorage.removeItem("read5");
+    localStorage.removeItem("read6");
+    localStorage.removeItem("read7");
+
 
     location.reload();
     }
