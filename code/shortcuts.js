@@ -201,7 +201,7 @@ document.addEventListener("keydown", (e) => {
 
   //Go to about page 
 
-  if (e.key === "a") {
+  if (e.shiftKey && e.code  === "a") {
     if (window.devAbout) {
       window.location.href = window.devAbout;
     }
