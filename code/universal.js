@@ -363,15 +363,36 @@ if (allProjectsVisited && !localStorage.getItem("egg20_found")) {
   location.reload();
 }
 
+
+// Egg 21
+
+const allMainRead = [
+  "read1",
+  "read2",
+  "read3",
+  "read4",
+  "read5",
+  "read6",
+  "read7",
+];
+
+let allMainPagesRead = allMainRead.every(key => localStorage.getItem(key));
+if (allMainPagesRead && !localStorage.getItem("egg21_found")) {
+  localStorage.setItem("egg21_found", "true");
+  localStorage.setItem("popupReload", "egg21_found");
+  location.reload();
+}
+
+
+/* PUT ON NEW PAGES
 window.addEventListener("scroll", function() {
 const scrolledTo = window.scrollY + window.innerHeight; 
 const pageHeight = document.documentElement.scrollHeight;
 
-if (scrolledTo >= pageHeight - 50) {
-  localStorage.setItem("all_books", "true");
+  if (scrolledTo >= pageHeight - 50) {
+    localStorage.setItem("all_books", "true");
   }
-});
-
+}); */
 
 
 // This cheatcode is for testing only! It gives you all of the eggs :D
@@ -459,6 +480,13 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("link11", "true");
     localStorage.setItem("link12", "true");
     localStorage.setItem("link13", "true");
+    localStorage.setItem("read1", "true");
+    localStorage.setItem("read2", "true");
+    localStorage.setItem("read3", "true");
+    localStorage.setItem("read4", "true");
+    localStorage.setItem("read5", "true");
+    localStorage.setItem("read6", "true");
+    localStorage.setItem("read7", "true");
     
     location.reload();
 

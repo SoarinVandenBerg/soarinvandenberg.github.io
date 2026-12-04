@@ -80,6 +80,16 @@
       <script>
         localStorage.setItem("visited_projects_index", "true");
       </script>
+      <script>
+        window.addEventListener("scroll", function() {
+        const scrolledTo = window.scrollY + window.innerHeight; 
+        const pageHeight = document.documentElement.scrollHeight;
+
+          if (scrolledTo >= pageHeight - 50) {
+            localStorage.setItem("read3", "true");
+          }
+        });
+      </script>
       <script src="../code/offline.js"></script>
       <script src="../code/universal.js"></script>
       <script src="../code/shortcuts.js"></script>
