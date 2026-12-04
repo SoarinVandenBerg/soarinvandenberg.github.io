@@ -10,14 +10,11 @@ const normalIcon = "/clutter/website_icon.png";
 const redIcon = "/clutter/red-images/redwebsite-icon.png";
 const normalFlowchart = "/clutter/Flowchart.png";
 const redFlowchart = "/clutter/red-images/redFlowchart.png";
-const normalBattery = "/clutter/battery.png";
-const redBattery = "/clutter/red-images/redbattery.png";
 
 const globeGif = document.querySelector("#globe");
 const humanPNG = document.querySelector("#human-made");
 const websiteIcon = document.querySelector("#favicon");
 const flowchartPNG = document.querySelector("#flowchart");
-const batteryPNG = document.querySelector("#battery");
 
 if (localStorage.getItem("rogueModeToggle") === "enabled") {
   document.body.classList.add("rogue-theme");
@@ -25,7 +22,6 @@ if (localStorage.getItem("rogueModeToggle") === "enabled") {
   if (humanPNG) humanPNG.src = redHuman;
   if (websiteIcon) websiteIcon.href = redIcon;
   if (flowchartPNG) flowchartPNG.src = redFlowchart;
-  if (batteryPNG) batteryPNG.src = redBattery;
 }
 
 const rogueMode = [

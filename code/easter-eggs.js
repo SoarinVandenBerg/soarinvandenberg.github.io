@@ -41,7 +41,7 @@ const listEggs = [
   { key: "egg3_found", text: "-Go to every separate countdown!" },
   { key: "egg4_found", text: "-Find the typo in the book reviews" },
   { key: "egg5_found", text: "-Beat the easter egg game!" },
-  { key: "egg6_found", text: "-Visit a page that doesnt exist" },
+  { key: "egg6_found", text: "-Visit a page that doesn't exist" },
   { key: "egg7_found", text: "-Easter egg for getting them all!" },
   { key: "egg8_found", text: "-Type the Konami code to unlock" },
   { key: "egg9_found", text: "-Visit the site 25 times!" },
