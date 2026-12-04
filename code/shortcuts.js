@@ -93,9 +93,15 @@ document.addEventListener("keydown", (e) => {
 });
 
 
- //Keyboard shortcuts
+  //Keyboard shortcuts
 
- document.addEventListener("keydown", (e) => {
+  document.addEventListener("keydown", (e) => {
+
+
+  //Dev Keys
+
+  window.devAbout = "https://soarinvandenberg.ca/about";
+
 
   //Previous page
 
@@ -191,5 +197,18 @@ document.addEventListener("keydown", (e) => {
       window.location.href = window.key9;
     }
   }
+
+
+  //Go to about page 
+
+  if (e.key === "a") {
+    if (window.devAbout) {
+      window.location.href = window.devAbout;
+    }
+  }
+
 });
+
+
+
 
