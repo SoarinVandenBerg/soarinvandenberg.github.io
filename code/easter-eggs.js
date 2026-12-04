@@ -167,10 +167,8 @@ listEggs.forEach(egg => {
     localStorage.removeItem("read8");
     localStorage.removeItem("read9");
 
-
     location.reload();
     }
-  
     
   noBtn.onclick = () => {
     overlay.style.display = "none";
