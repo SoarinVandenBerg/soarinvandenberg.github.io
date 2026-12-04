@@ -430,6 +430,7 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("egg18_found", "true");
     localStorage.setItem("egg19_found", "true");
     localStorage.setItem("egg20_found", "true");
+    localStorage.setItem("egg21_found", "true");
     localStorage.setItem("visits_index", "true");
     localStorage.setItem("visited_about", "true");
     localStorage.setItem("visited_ai", "true");

@@ -97,6 +97,7 @@ listEggs.forEach(egg => {
     localStorage.removeItem("egg18_found");
     localStorage.removeItem("egg19_found");
     localStorage.removeItem("egg20_found");
+    localStorage.removeItem("egg21_found");
     localStorage.removeItem("visits_index");
     localStorage.removeItem("visited_about");
     localStorage.removeItem("visited_ai");
