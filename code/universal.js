@@ -258,15 +258,32 @@ if (allLinkVisited && !localStorage.getItem("egg12_found")) {
 
 // Egg 13
 
-const allVideos = [
-  "visited_hankschannel",
-  "visited_vlogbrothers",
-  "visited_videofinder",
-  "visited_videos",
+const allRead = [
+  "read1", "read2",
+  "read3", "read4",
+  "read5", "read6",
+  "read7", "read8",
+  "read9", "read10",
+  "read11", "read12",
+  "read13", "read14",
+  "read15", "read16",
+  "read17", "read18",
+  "read19", "read20",
+  "read21", "read22",
+  "read23", "read24",
+  "read25", "read26",
+  "read27", "read28",
+  "read29", "read30",
+  "read31", "read32",
+  "read33", "read34",
+  "read35", "read36",
+  "read37", "read38",
+  "read39", "read40",
+  "read41", "read42",
 ]
 
-let allVideosVisited = allVideos.every(key => localStorage.getItem(key));
-if (allVideosVisited && !localStorage.getItem("egg13_found")) {
+let allPagesRead = allRead.every(key => localStorage.getItem(key));
+if (allPagesRead && !localStorage.getItem("egg13_found")) {
   localStorage.setItem("egg13_found", "true");
   localStorage.setItem("popupReload", "egg13_found");
   location.reload();
@@ -438,10 +455,6 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("visited_ai", "true");
     localStorage.setItem("visited_notes", "true");
     localStorage.setItem("visited_books", "true");
-    localStorage.setItem("visited_hankschannel", "true");
-    localStorage.setItem("visited_vlogbrothers", "true");
-    localStorage.setItem("visited_videofinder", "true");
-    localStorage.setItem("visited_videos", "true");
     localStorage.setItem("visited_contact", "true");
     localStorage.setItem("visited_guestbook", "true");
     localStorage.setItem("visited_countdowns", "true");

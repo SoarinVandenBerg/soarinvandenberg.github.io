@@ -48,7 +48,7 @@ const listEggs = [
   { key: "egg10_found", text: "-Type 42, the answer to everything" },
   { key: "egg11_found", text: "-Find the egg in the notes page" },
   { key: "egg12_found", text: "-Click on every link in the links" },
-  { key: "egg13_found", text: "-Visit every videos page on the site!" },
+  { key: "egg13_found", text: "Read every page on the site! (41 total)" },
   { key: "egg14_found", text: "-Find the original link to this page" },
   { key: "egg15_found", text: "-Scroll to the end of the books" },
   { key: "egg16_found", text: "-Archivist! Explore the forgotten pages" },
@@ -111,10 +111,6 @@ listEggs.forEach(egg => {
     localStorage.removeItem("visited_projects");
     localStorage.removeItem("visited_links");
     localStorage.removeItem("visited_404");
-    localStorage.removeItem("visited_hankschannel");
-    localStorage.removeItem("visited_vlogbrothers");
-    localStorage.removeItem("visited_videofinder");
-    localStorage.removeItem("visited_videos");
     localStorage.removeItem("visited_guide");
     localStorage.removeItem("visited_codingsprint_project");
     localStorage.removeItem("visited_esp-32_project");
