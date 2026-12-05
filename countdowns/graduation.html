@@ -30,6 +30,16 @@
     <script>
       localStorage.setItem("count02", "true");
     </script>
+    <script>
+        window.addEventListener("scroll", function() {
+        const scrolledTo = window.scrollY + window.innerHeight; 
+        const pageHeight = document.documentElement.scrollHeight;
+
+          if (scrolledTo >= pageHeight - 50) {
+            localStorage.setItem("read15", "true");
+          }
+        });
+    </script>
     <script src="countdowns.js"></script>
     <script src="../code/offline.js"></script>
     <script src="../code/universal.js"></script>

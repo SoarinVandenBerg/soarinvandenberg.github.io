@@ -403,17 +403,6 @@ if (allMainPagesRead && !localStorage.getItem("egg21_found")) {
 }
 
 
-/* PUT ON NEW PAGES
-window.addEventListener("scroll", function() {
-const scrolledTo = window.scrollY + window.innerHeight; 
-const pageHeight = document.documentElement.scrollHeight;
-
-  if (scrolledTo >= pageHeight - 50) {
-    localStorage.setItem("read8", "true");
-  }
-}); */
-
-
 // This cheatcode is for testing only! It gives you all of the eggs :D
 
 const cheatCode = [
