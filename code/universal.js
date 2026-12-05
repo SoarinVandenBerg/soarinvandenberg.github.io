@@ -280,6 +280,7 @@ const allRead = [
   "read37", "read38",
   "read39", "read40",
   "read41", "read42",
+  "read43", "read44",
 ]
 
 let allPagesRead = allRead.every(key => localStorage.getItem(key));
