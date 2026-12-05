@@ -1,4 +1,4 @@
- /* REMOVE THIS TO REACTIVATE BLOCK
+
   document.addEventListener("DOMContentLoaded", () => {
   const ua = navigator.userAgent;
 
@@ -11,5 +11,3 @@
     window.location.href = "/offline";
   }
 });
-
-*/
