@@ -13,9 +13,16 @@
       a template for future pages i add
     </p>
     <p class="text"><a href="https://soarinvandenberg.ca"><-- Exit</a></p>
-      <script src="code/offline.js"></script>
-      <script src="code/universal.js"></script>
-      <script src="code/shortcuts.js"></script>
+      <script>
+        window.addEventListener("scroll", function() {
+        const scrolledTo = window.scrollY + window.innerHeight; 
+        const pageHeight = document.documentElement.scrollHeight;
+
+          if (scrolledTo >= pageHeight - 50) {
+            localStorage.setItem("read44", "true");
+          }
+        })
+      </script>
       <script>
         window.prev = "https://soarinvandenberg.ca/";
 
@@ -29,5 +36,8 @@
         window.key8 = "https://soarinvandenberg.ca/";
         window.key9 = "https://soarinvandenberg.ca/";
       </script>
+      <script src="code/offline.js"></script>
+      <script src="code/universal.js"></script>
+      <script src="code/shortcuts.js"></script>
   </body>
 </html>

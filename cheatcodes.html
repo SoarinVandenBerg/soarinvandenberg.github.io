@@ -18,11 +18,21 @@
       -thats all i can think of right now lol ill do more later :D<br>
     <br><br></p>
     <p class="text"><a href="https://soarinvandenberg.ca"><-- Exit</a></p>
-      <script src="code/offline.js"></script>
-      <script src="code/universal.js"></script>
-      <script src="code/shortcuts.js"></script>
+    <script>
+        window.addEventListener("scroll", function() {
+        const scrolledTo = window.scrollY + window.innerHeight; 
+        const pageHeight = document.documentElement.scrollHeight;
+
+          if (scrolledTo >= pageHeight - 50) {
+            localStorage.setItem("read41", "true");
+          }
+        });
+      </script>
       <script>
         window.prev = "https://soarinvandenberg.ca/";
       </script>
+      <script src="code/offline.js"></script>
+      <script src="code/universal.js"></script>
+      <script src="code/shortcuts.js"></script>
   </body>
 </html>
