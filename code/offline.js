@@ -11,3 +11,25 @@
     window.location.href = "/offline";
   }
 });
+// NOT DONE
+const ansLife = [
+    "4", "2"
+];
+
+let ansPos = 0;
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === ansLife[ansPos]) {
+    ansPos++;
+
+    if (ansPos === ansLife.length) {
+    if (!localStorage.getItem("egg10_found")) {
+      localStorage.setItem("egg10_found", "true"); 
+      openEggPopup("egg10_found");
+    }
+    ansPos = 0;
+  }
+} else {
+  ansPos = 0;
+  }
+});
