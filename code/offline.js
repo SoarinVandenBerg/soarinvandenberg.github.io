@@ -1,4 +1,4 @@
-
+/*
   document.addEventListener("DOMContentLoaded", () => {
   const ua = navigator.userAgent;
 
@@ -33,3 +33,5 @@ document.addEventListener("keydown", (e) => {
   ansPos = 0;
   }
 });
+
+*/
