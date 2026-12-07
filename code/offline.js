@@ -1,5 +1,5 @@
   document.addEventListener("DOMContentLoaded", () => {
-  const allowed = localStorage.getItem("deviceAllowed") === "true";
+  const allowed = localStorage.getItem("deviceAllowed");
 
   if (allowed === "false" && window.location.pathname !== "/offline") {
     window.location.href = "/offline";
@@ -20,7 +20,7 @@ document.addEventListener("keydown", (e) => {
   if (e.key === lockCode[lockPosition]) {
     lockPosition++;
 
-    if (lockCode === lockPosition.length) {
+    if (lockPosition === lockCode.length) {
     localStorage.setItem("deviceAllowed", "false");
     window.location.href = "/offline";
     lockPosition = 0;
