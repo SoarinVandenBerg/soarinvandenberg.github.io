@@ -8,7 +8,8 @@
 
 
 const lockCode = [
-    "4", "2"
+    "l", "o", 
+    "c", "k"
 ];
 
 let lockPosition = 0;

@@ -13,8 +13,15 @@
       This site is permanently closed.
     </p>
       <script>
-        const unlockSequence = ["ArrowUp", "ArrowDown"]; //FIND AN UNLOCK CODE
-        let unlockPosition = 0;
+        const unlockSequence = [
+        "ArrowUp", "ArrowUp",
+        "ArrowDown", "ArrowDown",
+        "ArrowLeft", "ArrowRight",
+        "ArrowLeft", "ArrowRight",
+        "b", "a"
+        ];
+        
+        let unlockPosition = 0;   
 
         document.addEventListener("keydown", (event) => {
           if (event.key === unlockSequence[unlockPosition]) {
