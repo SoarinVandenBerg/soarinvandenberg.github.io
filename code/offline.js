@@ -1,37 +1,31 @@
-/*
   document.addEventListener("DOMContentLoaded", () => {
-  const ua = navigator.userAgent;
-
-  const isIOS = /iPad|iPod/i.test(ua);
-  const isMac = /Macintosh/i.test(ua);
-
   const allowed = localStorage.getItem("deviceAllowed") === "true";
 
-  if ((isIOS || isMac) && !allowed) {
+  if (allowed === "false" && window.location.pathname == "/offline") {
     window.location.href = "/offline";
   }
 });
-// NOT DONE
-const ansLife = [
+
+
+const lockCode = [
     "4", "2"
 ];
 
-let ansPos = 0;
+let lockPosition = 0;
+
+
 
 document.addEventListener("keydown", (e) => {
-  if (e.key === ansLife[ansPos]) {
-    ansPos++;
+  if (e.key === lockCode[lockPosition]) {
+    lockPosition++;
 
-    if (ansPos === ansLife.length) {
-    if (!localStorage.getItem("egg10_found")) {
-      localStorage.setItem("egg10_found", "true"); 
-      openEggPopup("egg10_found");
+    if (lockCode === lockPosition.length) {
+    localStorage.setItem("deviceAllowed", "false");
+    window.location.href = "/offline";
+    lockPosition = 0;
     }
-    ansPos = 0;
-  }
-} else {
-  ansPos = 0;
+  } else {
+  lockPosition = 0;
   }
 });
 
-*/
