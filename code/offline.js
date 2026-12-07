@@ -1,7 +1,7 @@
   document.addEventListener("DOMContentLoaded", () => {
   const allowed = localStorage.getItem("deviceAllowed") === "true";
 
-  if (allowed === "false" && window.location.pathname == "/offline") {
+  if (allowed === "false" && window.location.pathname !== "/offline") {
     window.location.href = "/offline";
   }
 });
