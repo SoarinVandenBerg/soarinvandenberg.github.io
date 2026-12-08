@@ -22,7 +22,7 @@ document.addEventListener("keydown", (e) => {
 
     if (lockPosition === lockCode.length) {
     localStorage.setItem("deviceAllowed", "false");
-    window.location.href = "/offline";
+    window.location.href = "../cluter/offline";
     lockPosition = 0;
     }
   } else {
