@@ -495,6 +495,44 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("read7", "true");
     localStorage.setItem("read8", "true");
     localStorage.setItem("read9", "true");
+    localStorage.setItem("read1", "true");
+    localStorage.setItem("read2", "true");
+    localStorage.setItem("read3", "true");
+    localStorage.setItem("read4", "true");
+    localStorage.setItem("read5", "true");
+    localStorage.setItem("read6", "true");
+    localStorage.setItem("read7", "true");
+    localStorage.setItem("read8", "true");
+    localStorage.setItem("read9", "true");
+    localStorage.setItem("read10", "true");
+    localStorage.setItem("read11", "true");
+    localStorage.setItem("read12", "true");
+    localStorage.setItem("read13", "true");
+    localStorage.setItem("read14", "true");
+    localStorage.setItem("read15", "true");
+    localStorage.setItem("read16", "true");
+    localStorage.setItem("read17", "true");
+    localStorage.setItem("read18", "true");
+    localStorage.setItem("read19", "true");
+    localStorage.setItem("read20", "true");
+    localStorage.setItem("read21", "true");
+    localStorage.setItem("read22", "true");
+    localStorage.setItem("read23", "true");
+    localStorage.setItem("read24", "true");
+    localStorage.setItem("read25", "true");
+    localStorage.setItem("read26", "true");
+    localStorage.setItem("read27", "true");
+    localStorage.setItem("read28", "true");
+    localStorage.setItem("read29", "true");
+    localStorage.setItem("read30", "true");
+    localStorage.setItem("read41", "true");
+    localStorage.setItem("read42", "true");
+    localStorage.setItem("read43", "true");
+    localStorage.setItem("read44", "true");
+
+    
+
+    
     
     location.reload();
 
