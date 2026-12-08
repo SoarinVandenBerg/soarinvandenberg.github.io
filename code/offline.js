@@ -2,8 +2,8 @@
   const allowed = localStorage.getItem("deviceAllowed");
 
   const isOfflinePage =
-    window.location.pathname.endsWith(/clutter/offline) ||
-    window.location.pathname.endsWith(/clutter/offline.html);
+    window.location.pathname.endsWith("/clutter/offline") ||
+    window.location.pathname.endsWith("/clutter/offline.html");
 
     if (allowed === "false" && !isOfflinePage) {
       window.location.href = "../clutter/offline";
