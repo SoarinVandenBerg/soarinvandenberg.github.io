@@ -206,6 +206,14 @@ p {
   image-rendering: pixelated;
 }
 
+.resetButton {
+  font-size: 14px;
+  font-family:'Departure Mono', monospace;
+  margin: 0;
+  color: black;
+}
+
+
 .searchbox {
   background: none;
   border: none;
@@ -439,6 +447,13 @@ body.visible-links .egg a:hover {
   color: #00be00;
 }
 
+body.visible-links .resetButton {
+  font-size: 14px;
+  font-family:'Departure Mono', monospace;
+  margin: 0;
+  color: #00be00;
+}
+
 body.visible-links.rogue-theme .egg a:hover {
   font-size: 14px;
   font-family:'Departure Mono', monospace;
@@ -468,4 +483,11 @@ body.visible-links.rogue-theme .eggButton {
   cursor: pointer;
   font-size: 14px;
   font-family:'Departure Mono', monospace;
+}
+
+body.visible-links.rogue-theme .resetButton {
+  font-size: 14px;
+  font-family:'Departure Mono', monospace;
+  margin: 0;
+  color: #780606;
 }
