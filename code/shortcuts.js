@@ -204,12 +204,12 @@ document.addEventListener("keydown", (e) => {
   }
 
 
-  //Go to about page 
+  //Go to about page (I had to look up how to make this one force reload)
 
   if (e.shiftKey && e.code  === "KeyA") {
     if (window.devAbout) {
       localStorage.setItem("keyAbout", "true");
-      window.location.href = window.devAbout;
+      window.location.href = window.devAbout + "?t=" + Date.now();
     }
   }
 
