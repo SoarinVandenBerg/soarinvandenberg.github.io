@@ -288,6 +288,17 @@ p {
   border-radius: 4px;
 }
 
+.visibleText {
+  font-size: 14px;
+  font-family:'Departure Mono', monospace;
+  margin: 0;
+  max-width: 800px;
+  z-index: 1;
+  position: relative;
+}
+
+
+
 
 /* Rogue mode! */
 
@@ -411,6 +422,16 @@ body.rogue-theme .video-frame {
   border-radius: 4px;
 }
 
+body.rogue-theme .visibleText {
+  font-size: 14px;
+  font-family:'Departure Mono', monospace;
+  margin: 0;
+  max-width: 800px;
+  z-index: 1;
+  position: relative;
+  color: #ff3333
+}
+
 
 /* Visible Links! */
 
@@ -454,6 +475,16 @@ body.visible-links .resetButton {
   color: #00be00;
 }
 
+body.visible-links .visibleText {
+  font-size: 14px;
+  font-family:'Departure Mono', monospace;
+  margin: 0;
+  max-width: 800px;
+  z-index: 1;
+  position: relative;
+  color: #00be00
+}
+
 body.visible-links.rogue-theme .egg a:hover {
   font-size: 14px;
   font-family:'Departure Mono', monospace;
@@ -489,5 +520,15 @@ body.visible-links.rogue-theme .resetButton {
   font-size: 14px;
   font-family:'Departure Mono', monospace;
   margin: 0;
+  color: #780606;
+}
+
+body.visible-links.rogue-theme .visibleText {
+  font-size: 14px;
+  font-family:'Departure Mono', monospace;
+  margin: 0;
+  max-width: 800px;
+  z-index: 1;
+  position: relative;
   color: #780606;
 }
