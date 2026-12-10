@@ -38,6 +38,32 @@ document.getElementById("Egg1")?.addEventListener("click", function() {
 });
 
 
+// Egg 7
+
+const allShortcuts = [
+  "egg19_found",
+  "keyLinks",
+  "keyEsc",
+  "keyAbout",
+  "key01",
+  "key02",
+  "key03",
+  "key04",
+  "key05",
+  "key06",
+  "key07",
+  "key08",
+  "key09",
+]
+
+let allShortcutsFound = allShortcuts.every(key => localStorage.getItem(key));
+if (allShortcutsFound && !localStorage.getItem("egg2_found")) {
+  localStorage.setItem("egg2_found", "true");
+  openEggPopup("egg2_found");
+}
+
+
+
 // Egg 3
 
 const countdownPages = [
@@ -532,11 +558,19 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("read43", "true");
     localStorage.setItem("read44", "true");
     localStorage.setItem("read45", "true");
-    localStorage.setItem("read46", "true");
+    localStorage.setItem("keyLinks", "true");
+    localStorage.setItem("keyEsc", "true");
+    localStorage.setItem("keyAbout", "true");
+    localStorage.setItem("key01", "true");
+    localStorage.setItem("key02", "true");
+    localStorage.setItem("key03", "true");
+    localStorage.setItem("key04", "true");
+    localStorage.setItem("key05", "true");
+    localStorage.setItem("key06", "true");
+    localStorage.setItem("key07", "true");
+    localStorage.setItem("key08", "true");
+    localStorage.setItem("key09", "true");
 
-    
-
-    
     
     location.reload();
 

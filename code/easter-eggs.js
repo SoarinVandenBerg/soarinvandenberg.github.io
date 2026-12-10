@@ -195,6 +195,18 @@ listEggs.forEach(egg => {
     localStorage.removeItem("read44");
     localStorage.removeItem("read45");
     localStorage.removeItem("read46");
+    localStorage.removeItem("keyLinks", "true");
+    localStorage.removeItem("keyEsc", "true");
+    localStorage.removeItem("keyAbout", "true");
+    localStorage.removeItem("key01", "true");
+    localStorage.removeItem("key02", "true");
+    localStorage.removeItem("key03", "true");
+    localStorage.removeItem("key04", "true");
+    localStorage.removeItem("key05", "true");
+    localStorage.removeItem("key06", "true");
+    localStorage.removeItem("key07", "true");
+    localStorage.removeItem("key08", "true");
+    localStorage.removeItem("key09", "true");
 
     location.reload();
     }

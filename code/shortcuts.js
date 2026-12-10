@@ -80,6 +80,7 @@ document.addEventListener("keydown", (e) => {
   document.body.classList.toggle("visible-links");
     if (document.body.classList.contains("visible-links")) {
       localStorage.setItem("visibleLinkToggle", "enabled");
+      localStorage.setItem("keyLinks", "true");
     } else {
     localStorage.removeItem("visibleLinkToggle");
       }
@@ -101,6 +102,7 @@ document.addEventListener("keydown", (e) => {
 
   if (e.key === "Escape") {
     if (window.prev) {
+      localStorage.setItem("keyEsc", "true");
       window.location.href = window.prev;
     }
   }
@@ -110,6 +112,7 @@ document.addEventListener("keydown", (e) => {
 
   if (e.shiftKey && e.code  === "Digit1") {
     if (window.key1) {
+      localStorage.setItem("key01", "true");
       window.location.href = window.key1;
     }
   }
@@ -119,6 +122,7 @@ document.addEventListener("keydown", (e) => {
 
   if (e.shiftKey && e.code === "Digit2") {
     if (window.key2) {
+      localStorage.setItem("key02", "true");
       window.location.href = window.key2;
     }
   }
@@ -128,6 +132,7 @@ document.addEventListener("keydown", (e) => {
 
   if (e.shiftKey && e.code === "Digit3") {
     if (window.key3) {
+      localStorage.setItem("key03", "true");
       window.location.href = window.key3;
     }
   }
@@ -138,6 +143,7 @@ document.addEventListener("keydown", (e) => {
 
   if (e.shiftKey && e.code === "Digit4") {
     if (window.key4) {
+      localStorage.setItem("key04", "true");
       window.location.href = window.key4;
     }
   }
@@ -148,6 +154,7 @@ document.addEventListener("keydown", (e) => {
 
   if (e.shiftKey && e.code === "Digit5") {
     if (window.key5) {
+      localStorage.setItem("key05", "true");
       window.location.href = window.key5;
     }
   }
@@ -158,6 +165,7 @@ document.addEventListener("keydown", (e) => {
 
   if (e.shiftKey && e.code === "Digit6") {
     if (window.key6) {
+      localStorage.setItem("key06", "true");
       window.location.href = window.key6;
     }
   }
@@ -168,6 +176,7 @@ document.addEventListener("keydown", (e) => {
 
   if (e.shiftKey && e.code === "Digit7") {
     if (window.key7) {
+      localStorage.setItem("key07", "true");
       window.location.href = window.key7;
     }
   }
@@ -178,6 +187,7 @@ document.addEventListener("keydown", (e) => {
 
   if (e.shiftKey && e.code === "Digit8") {
     if (window.key8) {
+      localStorage.setItem("key08", "true");
       window.location.href = window.key8;
     }
   }
@@ -188,6 +198,7 @@ document.addEventListener("keydown", (e) => {
   
   if (e.shiftKey && e.code === "Digit9") {
     if (window.key9) {
+      localStorage.setItem("key09", "true");
       window.location.href = window.key9;
     }
   }
@@ -197,6 +208,7 @@ document.addEventListener("keydown", (e) => {
 
   if (e.shiftKey && e.code  === "KeyA") {
     if (window.devAbout) {
+      localStorage.setItem("keyAbout", "true");
       window.location.href = window.devAbout;
     }
   }
