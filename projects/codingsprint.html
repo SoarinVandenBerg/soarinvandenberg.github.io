@@ -159,6 +159,11 @@
         });
       </script>
       <script>
+        function safeSet(id, text) {
+          const el = document.getElementById(id);
+          if (el) el.innerText = text;
+        }
+
         const reviewEnd = new Date("November 28, 2026 1:30:00");
 
         setInterval(() => {
