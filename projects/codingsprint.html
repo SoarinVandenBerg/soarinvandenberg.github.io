@@ -47,6 +47,10 @@
       That's all the advice on Hack Club I have for now as I'm not done my project. I'll come back later!
     <br><br>
     <p class="header">
+      Time since I submitted the project! (It shouldn't be over 14 days)
+    </p>
+    <p id="reviewDays" class="countdown"></p>
+    <p class="header">
       Notes I made during the project!
     </p><br>
     <div class="notes">
@@ -136,10 +140,10 @@
       
     </p><br>
     <p class="text"><a href="https://soarinvandenberg.ca"><-- Exit</a></p>
-    <script>
-      window.prev = "https://soarinvandenberg.ca/projects";
+      <script>
+        window.prev = "https://soarinvandenberg.ca/projects";
 
-      window.key1 = "https://porkbun.com";
+        window.key1 = "https://porkbun.com";
       </script>
       <script>
         localStorage.setItem("visited_codingsprint_project", "true");
@@ -153,6 +157,24 @@
             localStorage.setItem("read33", "true");
           }
         });
+      </script>
+      <script>
+        const reviewEnd = new Date("November 28, 2026 1:30:00");
+
+        setInterval(() => {
+          const now = new Date();
+          const diff = now - reviewEnd;
+
+          const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+          const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+          const minutes = Math.floor((diff / (1000 * 60)) % 60);
+          const seconds = Math.floor((diff / 1000) % 60);
+
+          const pad = (n) => String(n).padStart(2, "0");
+
+          safeSet("reviewDays",
+            `${pad(days)}:${pad(hours)}:${pad(minutes)}:${pad(seconds)}`);
+        }, 1000);
       </script>
       <script src="../code/offline.js"></script>
       <script src="../code/universal.js"></script>
