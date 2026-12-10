@@ -4,6 +4,8 @@ const allPages = [
 
   "https://soarinvandenberg.ca/clutter/life",
   "https://soarinvandenberg.ca/clutter/offline",
+  "https://soarinvandenberg.ca/lock",
+  "https://soarinvandenberg.ca/unlock",
   "https://soarinvandenberg.ca/clutter/guestbook",
   "https://soarinvandenberg.ca/countdowns",
   "https://soarinvandenberg.ca/countdowns/01",

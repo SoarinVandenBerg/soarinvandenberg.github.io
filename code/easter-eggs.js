@@ -37,7 +37,7 @@ let list = document.getElementById("eggList");
 
 const listEggs = [
   { key: "egg1_found", text: "-The bottom-right button" },
-  { key: "egg2_found", text: "remove" },
+  { key: "egg2_found", text: "-Use every available shortcut!" },
   { key: "egg3_found", text: "-Go to every separate countdown!" },
   { key: "egg4_found", text: "-Find the typo in the book reviews" },
   { key: "egg5_found", text: "-Beat the easter egg game!" },

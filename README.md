@@ -45,26 +45,28 @@ python -m http.server 8000
 (Becuase this site relies on Github Pages, Python's local server doesnt recognize filenames. If you want to test the routing locally, you will need to type .html at the end of the URL in your browser.)
 
 ## Easter eggs:
-One of the main bits of the site is the easter egg system. I've built it up over time, and now I'm at 19 total! Easter Eggs are things that you find in the site, and then a popup appears, taking you to the page! Here's a list of all of them so you get the idea:
+One of the main bits of the site is the easter egg system. I've built it up over time, and now I'm at 20 total! Easter Eggs are things that you find in the site, and then a popup appears, taking you to the page! Here's a list of all of them so you get the idea:
 
--The bottom-right button\
--Visit every page in the site!\
--Go to every separate countdown!\
--Find the typo in the book reviews\
--Beat the easter egg game!\
--Visit a page that doesnt exist\
--Easter egg for getting them all!\
--Type the Konami code to unlock\
--Visit the site 25 times!\
--Type 42, the answer to everything\
--Find the egg in the notes page\
--Click on every link in the links\
--Visit every videos page on the site!\
--Find the original link to this page\
--Scroll to the end of the books\
--Archivist! Explore the forgotten pages\
--Gambling addict! Press random 25 times!\
--Free from Corporation Rim!
+  -The bottom-right button\
+  -Use every available shortcut!\
+  -Go to every separate countdown!\
+  -Find the typo in the book reviews\
+  -Beat the easter egg game!\
+  -Visit a page that doesn't exist\
+  -Easter egg for getting them all!\
+  -Type the Konami code to unlock\
+  -Visit the site 25 times!\
+  -Type 42, the answer to everything\
+  -Find the egg in the notes page\
+  -Click on every link in the links\
+  -Read every page on the site! (41 total)\
+  -Find the original link to this page\
+  -Scroll to the end of the books\
+  -Archivist! Explore the forgotten pages\
+  -Gambling addict! Press random 25 times!\
+  -Free from Corporation Rim!\
+  -Visit every project on projects page!\
+  -Read the pages on the main tree
 
 Alternatively, you can type 132435 in the easter eggs page to unlock them all at once! The reset button is in the bottom right corner.
 
@@ -106,6 +108,7 @@ It's kinda build like a maze. I originally just linked a few pages together, but
 8. [End of Class](https://soarinvandenberg.ca/countdowns/07) 
 
 Alternatively, check out the [guide](https://soarinvandenberg.ca/guide) page!
+
 ## Other pages not part of the main tree
 These arent attached for various reasons, but here's a list of all of them.\
 
@@ -127,7 +130,7 @@ I'm in the process of cleaning up the code as my skills have improved over the m
 Some pages I update frequently like the books page, where I do weekly book reviews and put them there. Another one is the notes page, which basically acts like a blog or an update log for this website. It dates pretty far back so you can see the history of everything here.
 
 ## Some other cool stuff
-The most recent thing is "rogue" mode! It's based off the murderbot book series, and if you type rogue into your keyboard, it makes the whole site red instead of the normal green! Type it again to toggle.
+The most recent thing is "rogue" mode! It's based off the murderbot book series, and if you type rogue into your keyboard, it makes the whole site red instead of the normal green! Type it again to toggle. I'm also working on making the site better for mobile and adding keyboard shortcuts for desktop.
 
 
 
