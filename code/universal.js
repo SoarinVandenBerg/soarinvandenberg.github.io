@@ -62,11 +62,19 @@ if (allSiteVisited && !localStorage.getItem("egg2_found")) {
 // Egg 3
 
 const countdownPages = [
+  "visited_countdowns",
   "count01",
   "count02",
   "count03",
   "count04",
   "count05",
+  "count06",
+  "count07",
+  "count08",
+  "count09",
+  "count10",
+  "count11",
+  "count12",
 ];
 
 let allCountVisited = countdownPages.every(key => localStorage.getItem(key));
@@ -118,6 +126,8 @@ const allEggs = [
   "egg17_found",
   "egg18_found",
   "egg19_found",
+  "egg20_found",
+  "egg21_found",
 ]
 
 let allEggsFound = allEggs.every(key => localStorage.getItem(key));
@@ -281,6 +291,7 @@ const allRead = [
   "read39", "read40",
   "read41", "read42",
   "read43", "read44",
+  "read45", "read46",
 ]
 
 let allPagesRead = allRead.every(key => localStorage.getItem(key));
@@ -473,6 +484,9 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("count07", "true");
     localStorage.setItem("count08", "true");
     localStorage.setItem("count09", "true");
+    localStorage.setItem("count10", "true");
+    localStorage.setItem("count11", "true");
+    localStorage.setItem("count12", "true");
     localStorage.setItem("link1", "true");
     localStorage.setItem("link2", "true");
     localStorage.setItem("link3", "true");
@@ -529,6 +543,8 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("read42", "true");
     localStorage.setItem("read43", "true");
     localStorage.setItem("read44", "true");
+    localStorage.setItem("read45", "true");
+    localStorage.setItem("read46", "true");
 
     
 

@@ -123,12 +123,6 @@ listEggs.forEach(egg => {
     localStorage.removeItem("OldIndex");
     localStorage.removeItem("OldNotes");
     localStorage.removeItem("OldBooks");
-    localStorage.removeItem("count1");
-    localStorage.removeItem("count2");
-    localStorage.removeItem("count3");
-    localStorage.removeItem("count4");
-    localStorage.removeItem("count5");
-    localStorage.removeItem("count6");
     localStorage.removeItem("count01");
     localStorage.removeItem("count02");
     localStorage.removeItem("count03");
@@ -139,6 +133,8 @@ listEggs.forEach(egg => {
     localStorage.removeItem("count08");
     localStorage.removeItem("count09");
     localStorage.removeItem("count10");
+    localStorage.removeItem("count11");
+    localStorage.removeItem("count12");
     localStorage.removeItem("link1");
     localStorage.removeItem("link2");
     localStorage.removeItem("link3");
@@ -197,6 +193,8 @@ listEggs.forEach(egg => {
     localStorage.removeItem("read42");
     localStorage.removeItem("read43");
     localStorage.removeItem("read44");
+    localStorage.removeItem("read45");
+    localStorage.removeItem("read46");
 
     location.reload();
     }

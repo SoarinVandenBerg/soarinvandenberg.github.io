@@ -519,4 +519,89 @@ setInterval(() => {
     : weeks.toFixed(2);
   
     document.getElementById("countdown10").innerText = display;
-  }, 1000);
+  }, 1000); 
+
+
+// School days until the next break
+
+const nextBreak = new Date("December 18, 2026 15:10:00");
+
+function countBreakDaysPrecise(now, end) {
+  const start = new Date(now);
+
+  const breakStart = new Date(start);
+  breakStart.setHours(8, 40, 0, 0);
+
+  const breakEnd = new Date(start);
+  breakEnd.setHours(15, 10, 0, 0);
+
+  let fraction = 0;
+  const weekday = start.getDay();
+  const totalMinutes = 390;
+
+  if (weekday >= 1 && weekday <= 5) {
+    if (start < breakStart) {
+      fraction = 1;
+    }
+    else if (start >= breakEnd) {
+      fraction = 0;
+    }
+    else {
+      let minutesLeft = (breakEnd - start) / 60000;
+      fraction = minutesLeft / totalMinutes;
+    }
+  }
+
+  let breakDays = 0;
+
+  let d = new Date(start);
+  d.setHours(0, 0, 0, 0);
+  d.setDate(d.getDate() + 1);
+
+  const endDay = new Date(end);
+  endDay.setHours(0, 0, 0, 0);
+
+  while (d <= endDay) {
+    const wd = d.getDay();
+    if (wd >= 1 && wd <= 5) {
+      breakDays++;
+    }
+    d.setDate(d.getDate() + 1);
+  }
+
+  return breakDays + fraction;
+}
+setInterval(() => {
+const precise = countBreakDaysPrecise(new Date(), nextBreak);
+
+let display = precise % 1 === 0
+  ? precise.toString()
+  : precise.toFixed(2);
+
+safeSet("countdown12", display);
+}, 1000);
+
+
+// Time left until break
+
+const breakFreedom = new Date("December 18, 2026 15:10:00");
+
+setInterval(() => {
+  const now3 = new Date();
+  const diff = breakFreedom - now3;
+
+  if (diff <= 0) {
+    safeSet("countdown11", "The school year is temporarily over!");
+    return;
+  }
+
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((diff / (1000 * 60)) % 60);
+  const seconds = Math.floor((diff / 1000) % 60);
+
+  const pad = (n) => String(n).padStart(2, "0");
+
+  safeSet("countdown11",
+    `${pad(days)}:${pad(hours)}:${pad(minutes)}:${pad(seconds)}`);
+}, 1000);

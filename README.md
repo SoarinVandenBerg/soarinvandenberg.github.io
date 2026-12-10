@@ -96,14 +96,14 @@ It's kinda build like a maze. I originally just linked a few pages together, but
 7. [Videos](https://soarinvandenberg.ca/videos)
 8. [Guide](https://soarinvandenberg.ca/guide)
 ### Fifth line:
-1. [Yearly Weeks Left](https://soarinvandenberg.ca/countdowns/weeks)
-2. [End of Month](https://soarinvandenberg.ca/countdowns/month-end)
-3. [End of Year](https://soarinvandenberg.ca/countdowns/year-end)
-4. [Days Until Grad](https://soarinvandenberg.ca/countdowns/graduation)
-5. [School Day](https://soarinvandenberg.ca/countdowns/school-day)
-6. [Time School Year](https://soarinvandenberg.ca/countdowns/time-left)
-7. [Days Left In School](https://soarinvandenberg.ca/countdowns/days-left)
-8. [End of Class](https://soarinvandenberg.ca/countdowns/class-time)
+1. [Yearly Weeks Left](https://soarinvandenberg.ca/countdowns/10)
+2. [End of Month](https://soarinvandenberg.ca/countdowns/04)
+3. [End of Year](https://soarinvandenberg.ca/countdowns/03)
+4. [Days Until Grad](https://soarinvandenberg.ca/countdowns/02)
+5. [School Day](https://soarinvandenberg.ca/countdowns/06)
+6. [Time School Year](https://soarinvandenberg.ca/countdowns/08)
+7. [Days Left In School](https://soarinvandenberg.ca/countdowns/09)
+8. [End of Class](https://soarinvandenberg.ca/countdowns/07) 
 
 Alternatively, check out the [guide](https://soarinvandenberg.ca/guide) page!
 ## Other pages not part of the main tree
