@@ -38,27 +38,6 @@ document.getElementById("Egg1")?.addEventListener("click", function() {
 });
 
 
-// Egg 2
-
-const sitePages = [
-  "visited_about",
-  "visited_notes",
-  "visited_books",
-  "visited_contact",
-  "visited_countdowns",
-  "visited_index",
-  "visited_pages",
-  "visited_projects",
-  "visited_links",
-];
-
-let allSiteVisited = sitePages.every(key => localStorage.getItem(key));
-if (allSiteVisited && !localStorage.getItem("egg2_found")) {
-  localStorage.setItem("egg2_found", "true");
-  openEggPopup("egg2_found");
-}
-
-
 // Egg 3
 
 const countdownPages = [
@@ -256,6 +235,15 @@ document.getElementById("site13")?.addEventListener("click", function() {
   "link12",
   "link13",
   "link14",
+  "visited_about",
+  "visited_notes",
+  "visited_books",
+  "visited_contact",
+  "visited_countdowns",
+  "visited_index",
+  "visited_pages",
+  "visited_projects",
+  "visited_links",
 ];
 
 let allLinkVisited = linkPages.every(key => localStorage.getItem(key));
