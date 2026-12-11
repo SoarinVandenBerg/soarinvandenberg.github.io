@@ -209,7 +209,7 @@ document.addEventListener("keydown", (e) => {
   if (e.shiftKey && e.code  === "KeyA") {
     if (window.devAbout) {
       localStorage.setItem("keyAbout", "true");
-      window.location.href = window.devAbout + "?t=" + Date.now();
+      window.location.href = window.devAbout;
     }
   }
 
