@@ -484,7 +484,7 @@ body.visible-links .visibleText {
   max-width: 800px;
   z-index: 1;
   position: relative;
-  color: #780606;
+  color: #00be00;
 }
 
 body.visible-links.rogue-theme .egg a:hover {
