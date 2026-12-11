@@ -303,12 +303,11 @@ p {
 }
 
 .visibleText {
-  font-size: 14px;
-  font-family:'Departure Mono', monospace;
-  margin: 0;
-  max-width: 800px;
-  z-index: 1;
-  position: relative;
+  opacity: 0;
+}
+
+.visibleText:hover {
+  opacity: 0;
 }
 
 
@@ -444,16 +443,6 @@ body.rogue-theme .video-frame {
   height: 315px;
   border: 2px solid #780606;
   border-radius: 4px;
-}
-
-body.rogue-theme .visibleText {
-  font-size: 14px;
-  font-family:'Departure Mono', monospace;
-  margin: 0;
-  max-width: 800px;
-  z-index: 1;
-  position: relative;
-  color: #ff3333
 }
 
 
