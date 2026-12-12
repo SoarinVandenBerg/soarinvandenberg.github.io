@@ -1,4 +1,4 @@
-# Soarin's Website!
+# My Website!
 ![Homepage](https://soarinvandenberg.ca/clutter/homepage.png)
 
 ## LINK!
