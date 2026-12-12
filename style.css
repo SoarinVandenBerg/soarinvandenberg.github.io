@@ -270,13 +270,21 @@ p {
   position: relative;
 }
 
+.shinyInvisibleText {
+  opacity: 0;
+}
+
+.shinyInvisibleText:hover {
+  opacity: 1;
+  color: #00be00
+}
+
 .invisibleText {
   opacity: 0;
 }
 
 .invisibleText:hover {
   opacity: 1;
-  color: #00be00
 }
 
 
@@ -404,7 +412,7 @@ body.rogue-theme .visibleText {
   color: #ff3333
 }
 
-body.rogue-theme .invisibleText:hover {
+body.rogue-theme .shinyInvisibleText:hover {
   opacity: 1;
   color: #780606
 }
@@ -478,12 +486,12 @@ body.visible-links.rogue-theme .visibleText {
   color: #780606;
 }
 
-body.visible-links.rogue-theme .invisibleText {
+body.visible-links.rogue-theme .shinyInvisibleText {
   opacity: 1;
   color: #780606;
 }
 
-body.visible-links .invisibleText {
+body.visible-links .shinyInvisibleText {
   opacity: 1;
   color: #00be00;
 }
