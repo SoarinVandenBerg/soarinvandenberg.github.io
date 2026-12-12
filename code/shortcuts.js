@@ -79,8 +79,8 @@ document.addEventListener("keydown", (e) => {
   if (e.shiftKey && e.key.toLowerCase() === "l") {
   document.body.classList.toggle("visible-links");
     if (document.body.classList.contains("visible-links")) {
-      localStorage.setItem("visibleLinkToggle", "enabled");
       localStorage.setItem("keyLinks", "true");
+      localStorage.setItem("visibleLinkToggle", "enabled");
     } else {
     localStorage.removeItem("visibleLinkToggle");
       }
@@ -96,6 +96,7 @@ document.addEventListener("keydown", (e) => {
   //Dev Keys
 
   window.devAbout = "https://soarinvandenberg.ca/about";
+  window.devHome = "https://soarinvandenberg.ca";
 
 
   //Previous page
@@ -204,12 +205,22 @@ document.addEventListener("keydown", (e) => {
   }
 
 
-  //Go to about page (I had to look up how to make this one force reload)
+  //Go to about page 
 
   if (e.shiftKey && e.code  === "KeyA") {
     if (window.devAbout) {
       localStorage.setItem("keyAbout", "true");
       window.location.href = window.devAbout;
+    }
+  }
+
+
+  //Go to home page
+
+  if (e.shiftKey && e.code  === "Escape") {
+    if (window.devHome) {
+      localStorage.setItem("keyHome", "true");
+      window.location.href = window.devHome;
     }
   }
 

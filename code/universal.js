@@ -44,6 +44,7 @@ const allShortcuts = [
   "egg19_found",
   "keyLinks",
   "keyEsc",
+  "keyHome",
   "keyAbout",
   "key01",
   "key02",
@@ -560,6 +561,7 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("read45", "true");
     localStorage.setItem("keyLinks", "true");
     localStorage.setItem("keyEsc", "true");
+    localStorage.setItem("keyHome", "true");
     localStorage.setItem("keyAbout", "true");
     localStorage.setItem("key01", "true");
     localStorage.setItem("key02", "true");

@@ -197,6 +197,7 @@ listEggs.forEach(egg => {
     localStorage.removeItem("read46");
     localStorage.removeItem("keyLinks", "true");
     localStorage.removeItem("keyEsc", "true");
+    localStorage.removeItem("keyHome", "true");
     localStorage.removeItem("keyAbout", "true");
     localStorage.removeItem("key01", "true");
     localStorage.removeItem("key02", "true");
