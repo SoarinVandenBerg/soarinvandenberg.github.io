@@ -404,7 +404,7 @@ body.rogue-theme .visibleText {
   color: #ff3333
 }
 
-.invisibleText:hover {
+body.rogue-theme .invisibleText:hover {
   opacity: 1;
   color: #780606
 }
