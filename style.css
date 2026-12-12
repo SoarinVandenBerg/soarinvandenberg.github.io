@@ -471,6 +471,16 @@ body.visible-links.rogue-theme .eggButton {
   
 }
 
+body.visible-links.rogue-theme .shinyInvisibleText {
+  opacity: 1;
+  color: #780606;
+}
+
+body.visible-links .shinyInvisibleText {
+  opacity: 1;
+  color: #00be00;
+}
+
 body.visible-links.rogue-theme .resetButton {
   font-size: 14px;
   margin: 0;
@@ -484,14 +494,4 @@ body.visible-links.rogue-theme .visibleText {
   z-index: 1;
   position: relative;
   color: #780606;
-}
-
-body.visible-links.rogue-theme .shinyInvisibleText {
-  opacity: 1;
-  color: #780606;
-}
-
-body.visible-links .shinyInvisibleText {
-  opacity: 1;
-  color: #00be00;
 }

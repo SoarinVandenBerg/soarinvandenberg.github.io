@@ -1,12 +1,24 @@
-//I looked up how to do this one so credit to google!!
+// I looked up how to do this one so credit to google!!
 
 
-//Finding latest video multiple channels code
+// Channel ID
 
-const API_KEY = "AIzaSyD1zP0euN0zVChL9i8rSumRRZmwIcRKywo";
-const HANK_CHANNEL_ID = "UCOT2iLov0V7Re7ku_3UBtcQ";
-const VLOG_CHANNEL_ID = "UCGaVdbSav8xWuFWTadK6loA"; 
-const STUFF_CHANNEL_ID = "UCj1VqrHhDte54oLgPG4xpuQ";
+const APIKey = "AIzaSyD1zP0euN0zVChL9i8rSumRRZmwIcRKywo";
+const hankId = "UCOT2iLov0V7Re7ku_3UBtcQ";
+const vlogbrothersId = "UCGaVdbSav8xWuFWTadK6loA"; 
+const stuffId = "UCj1VqrHhDte54oLgPG4xpuQ";
+const davidAchuId = "UCFZHhzU1hVeRqvgor5Jl3iQ";
+const bogId = "UCZXW8E1__d5tZb-wLFOt8TQ";
+const kertId = "UCbtEd1MuY6gd2RpdWqkzXFw";
+
+
+// Playlist ID
+const hankUploadsId = "UUOT2iLov0V7Re7ku_3UBtcQ";
+const vlogbrothersUploadsId = "UUGaVdbSav8xWuFWTadK6loA"; 
+const stuffUploadsId = "UUj1VqrHhDte54oLgPG4xpuQ";
+const davidAchuUploadsId = "UUFZHhzU1hVeRqvgor5Jl3iQ";
+const bogUploadsId = "UUZXW8E1__d5tZb-wLFOt8TQ";
+const kertUploadsId = "UUbtEd1MuY6gd2RpdWqkzXFw";
 
 
 // COVER VIDS (do not remove!)
@@ -14,7 +26,7 @@ const STUFF_CHANNEL_ID = "UCj1VqrHhDte54oLgPG4xpuQ";
 async function getLatestVlogVideo() {
   const url =
     `https://www.googleapis.com/youtube/v3/search?` +
-    `key=${API_KEY}` +
+    `key=${APIKey}` +
     `&channelId=${VLOG_CHANNEL_ID}` +
     `&order=date` +
     `&part=snippet` +
@@ -32,67 +44,12 @@ async function getLatestVlogVideo() {
 
 
 
-async function getLatestHankVideo() {
-  const url =
-    `https://www.googleapis.com/youtube/v3/search?` +
-    `key=${API_KEY}` +
-    `&channelId=${HANK_CHANNEL_ID}` +
-    `&order=date` +
-    `&part=snippet` +
-    `&type=video` +
-    `&maxResults=1`;
-
-  const response = await fetch(url);
-  const data = await response.json();
-
-  const latest = data.items[0];
-  const videoId = latest.id.videoId;
-
-  document.getElementById("hankvideo").src = `https://yout-ube.com/watch?v=${videoId}`;
-}
-
-
-
-
-//Vlogbrothers latest 12 code
-
-async function getLatestVlogTwelve() {
-  const url =
-    `https://www.googleapis.com/youtube/v3/playlistItems?` +
-    `key=${API_KEY}` +
-    `&playlistId=${VLOG_CHANNEL_ID}` +
-    `&part=snippet` +
-    `&maxResults=12`;
-
-  const response = await fetch(url);
-  const data = await response.json();
-
-  if (!data.items || data.items.length === 0) return;
-
-  const container = document.getElementById("vlog-list");
-  container.innerHTML = "";
-
-  data.items.forEach(item => {
-    const videoId = item.snippet.resourceId.videoId;
-
-    const iframe = document.createElement("iframe");
-
-    iframe.classList.add("video-frame");
-    iframe.allowFullscreen = true;
-
-    iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
-
-    container.appendChild(iframe);
-  });
-}
-
-
 //Hanks channel latest 12 code
 
 async function getLatestHankTwelve() {
   const url =
     `https://www.googleapis.com/youtube/v3/playlistItems?` +
-    `key=${API_KEY}` +
+    `key=${APIKey}` +
     `&playlistId=${HANK_CHANNEL_ID1}` +
     `&part=snippet` +
     `&maxResults=12`;
