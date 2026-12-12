@@ -185,13 +185,6 @@ p {
   image-rendering: pixelated;
 }
 
-.resetButton {
-  font-size: 14px;
-  margin: 0;
-  color: black;
-}
-
-
 .searchbox {
   background: none;
   border: none;
@@ -432,12 +425,6 @@ body.visible-links.rogue-theme a {
   font-family: 'Departure Mono', Monospace;
 }
 
-body.visible-links .resetButton {
-  font-size: 14px;
-  margin: 0;
-  color: #00be00;
-}
-
 body.visible-links .visibleText {
   font-size: 14px;
   margin: 0;
@@ -479,12 +466,6 @@ body.visible-links.rogue-theme .shinyInvisibleText {
 body.visible-links .shinyInvisibleText {
   opacity: 1;
   color: #00be00;
-}
-
-body.visible-links.rogue-theme .resetButton {
-  font-size: 14px;
-  margin: 0;
-  color: #780606;
 }
 
 body.visible-links.rogue-theme .visibleText {
