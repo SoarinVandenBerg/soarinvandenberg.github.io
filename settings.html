@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="icon" id="favicon" href="https://soarinvandenberg.ca/clutter/website_icon.png">
+    <title>TEMPLATE - Soarin's Website</title>
+    <link rel="stylesheet" href="https://soarinvandenberg.ca/style.css">
+    <meta name="robots" content="noindex">
+  </head>
+  <body>
+    <p class="title">
+      Settings
+    </p><br><p class="text">
+      This is a settings page for mobile users to make it so they can use the
+      shortcuts/settings too! It works on desktop also, but the keyboard shortcuts are easier.
+    </p><br><br>
+    <button id="toggle01" class="popupbuttons" background:none; border:none;"><span class="text">test!</span></button>
+    <br><br>
+    <p class="text"><a href="https://soarinvandenberg.ca"><-- Exit</a></p>
+      <script>
+        document.getElementById("toggle01")?.addEventListener("click", function() {
+          localStorage.setItem("egg20_found", "true");
+        });
+      </script>
+      <script>
+        window.addEventListener("scroll", function() {
+        const scrolledTo = window.scrollY + window.innerHeight; 
+        const pageHeight = document.documentElement.scrollHeight;
+
+          if (scrolledTo >= pageHeight - 50) {
+            localStorage.setItem("read47", "true");
+          }
+        })
+      </script>
+      <script>
+        window.prev = "https://soarinvandenberg.ca/";
+      </script>
+      <script src="code/offline.js"></script>
+      <script src="code/universal.js"></script>
+      <script src="code/shortcuts.js"></script>
+  </body>
+</html>
