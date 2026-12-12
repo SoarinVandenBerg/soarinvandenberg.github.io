@@ -5,7 +5,32 @@
 
 const API_KEY = "AIzaSyD1zP0euN0zVChL9i8rSumRRZmwIcRKywo";
 const HANK_CHANNEL_ID = "UCOT2iLov0V7Re7ku_3UBtcQ";
-const VLOG_CHANNEL_ID = "UCGaVdbSav8xWuFWTadK6loA";
+const VLOG_CHANNEL_ID = "UCGaVdbSav8xWuFWTadK6loA"; 
+const STUFF_CHANNEL_ID = "UCj1VqrHhDte54oLgPG4xpuQ";
+
+
+// COVER VIDS (do not remove!)
+
+async function getLatestVlogVideo() {
+  const url =
+    `https://www.googleapis.com/youtube/v3/search?` +
+    `key=${API_KEY}` +
+    `&channelId=${VLOG_CHANNEL_ID}` +
+    `&order=date` +
+    `&part=snippet` +
+    `&type=video` +
+    `&maxResults=1`;
+
+  const response = await fetch(url);
+  const data = await response.json();
+
+  const latest = data.items[0];
+  const videoId = latest.id.videoId;
+
+  document.getElementById("vlogvideo").src = `https://yout-ube.com/watch?v=${videoId}`;
+}
+
+
 
 async function getLatestHankVideo() {
   const url =
@@ -28,35 +53,14 @@ async function getLatestHankVideo() {
 
 
 
-async function getLatestVlogVideo() {
-  const url =
-    `https://www.googleapis.com/youtube/v3/search?` +
-    `key=${API_KEY}` +
-    `&channelId=${VLOG_CHANNEL_ID}` +
-    `&order=date` +
-    `&part=snippet` +
-    `&type=video` +
-    `&maxResults=1`;
-
-  const response = await fetch(url);
-  const data = await response.json();
-
-  const latest = data.items[0];
-  const videoId = latest.id.videoId;
-
-  document.getElementById("vlogvideo").src = `https://yout-ube.com/watch?v=${videoId}`;
-}
-
 
 //Vlogbrothers latest 12 code
-
-const VLOG_UPLOADS = "UUGaVdbSav8xWuFWTadK6loA";
 
 async function getLatestVlogTwelve() {
   const url =
     `https://www.googleapis.com/youtube/v3/playlistItems?` +
     `key=${API_KEY}` +
-    `&playlistId=${VLOG_UPLOADS}` +
+    `&playlistId=${VLOG_CHANNEL_ID}` +
     `&part=snippet` +
     `&maxResults=12`;
 
@@ -85,9 +89,7 @@ async function getLatestVlogTwelve() {
 
 //Hanks channel latest 12 code
 
-const HANK_CHANNEL_ID1 = "UUOT2iLov0V7Re7ku_3UBtcQ";
-
-async function getLatestTwelve() {
+async function getLatestHankTwelve() {
   const url =
     `https://www.googleapis.com/youtube/v3/playlistItems?` +
     `key=${API_KEY}` +
@@ -118,7 +120,13 @@ async function getLatestTwelve() {
 }
 
 
+// Latest StuffMadeHere 12 videos
+
+
+
 if (document.getElementById("hankvideo")) getLatestHankVideo();
 if (document.getElementById("vlogvideo")) getLatestVlogVideo();
-if (document.getElementById("hank-list")) getLatestTwelve();
+if (document.getElementById("stuffvideo")) getLatestStuffVideo();
+if (document.getElementById("hank-list")) getLatestHankTwelve();
 if (document.getElementById("vlog-list")) getLatestVlogTwelve();
+if (document.getElementById("stuff-list")) getLatestStuffTwelve();
