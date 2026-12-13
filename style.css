@@ -171,6 +171,17 @@ iframe {
   cursor: pointer;
 }
 
+.activatedpopupbuttons {
+  flex: 1;
+  padding: 10px;
+  background: black;
+  color: #00be00;
+  border: 2px solid #00be00;
+  border-radius: 4px;
+  font-family: 'Departure Mono', monospace;
+  cursor: pointer; /* FIX */
+}
+
 .pages {
   font-size: 14px;
   margin: 0;

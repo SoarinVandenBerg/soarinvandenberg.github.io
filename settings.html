@@ -13,12 +13,53 @@
       This is a settings page for mobile users to make it so they can use the
       shortcuts/settings too! It works on desktop also, but the keyboard shortcuts are easier.
     </p><br><br>
-    <button id="toggle01" class="popupbuttons" background:none; border:none;"><span class="text">test!</span></button>
+    <button id="toggle01" class="popupbuttons" background:none; border:none;"><span class="text">Rogue Mode</span></button>
+    <br><br>
+    <button id="toggle02" class="popupbuttons" background:none; border:none;"><span class="text">Visible Links</span></button>
+    <br><br>
+    <button id="toggle03" class="popupbuttons" background:none; border:none;"><span class="text">Offline Mode</span></button>
     <br><br>
     <p class="text"><a href="https://soarinvandenberg.ca"><-- Exit</a></p>
       <script>
-        document.getElementById("toggle01")?.addEventListener("click", function() {
-          localStorage.setItem("egg20_found", "true");
+        document.getElementById("toggle01")?.addEventListener("click", () => {
+              if (!localStorage.getItem("egg19_found")) {
+                localStorage.setItem("egg19_found", "true")
+                localStorage.setItem("popupReload", "egg19_found", "true")
+              }
+                
+              document.body.classList.toggle("rogue-theme");
+
+              if (document.body.classList.contains("rogue-theme")) {
+                localStorage.setItem("rogueModeToggle", "enabled");
+                if (globeGif) globeGif.src = redGlobe;
+                if (humanPNG) humanPNG.src = redHuman;
+                if (websiteIcon) websiteIcon.href = redIcon;
+                if (flowchartPNG) flowchartPNG.src = redFlowchart;
+              } else {
+                localStorage.removeItem("rogueModeToggle");
+                if (globeGif) globeGif.src = normalGlobe;
+                if (humanPNG) humanPNG.src = normalHuman;
+                if (websiteIcon) websiteIcon.href = normalIcon;
+                if (flowchartPNG) flowchartPNG.src = normalFlowchart;
+              }
+
+              window.location.reload();
+            });
+      </script>
+      <script>
+        document.getElementById("toggle02")?.addEventListener("click", function() {
+          document.body.classList.toggle("visible-links");
+          if (document.body.classList.contains("visible-links")) {
+            localStorage.setItem("keyLinks", "true");
+            localStorage.setItem("visibleLinkToggle", "enabled");
+          } else {
+            localStorage.removeItem("visibleLinkToggle");
+            }
+          });
+      </script>
+      <script>
+        document.getElementById("toggle03")?.addEventListener("click", function() {
+          localStorage.setItem("deviceAllowed", "false");
         });
       </script>
       <script>
