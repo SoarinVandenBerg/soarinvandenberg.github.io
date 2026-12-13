@@ -48,6 +48,7 @@ const allPages = [
   "https://soarinvandenberg.ca/guide",
   "https://soarinvandenberg.ca/template",
   "https://soarinvandenberg.ca/projects/codesprint",
+  "https://soarinvandenberg.ca/settings",
 ];
 
 if (randomButton) {

@@ -4,6 +4,7 @@
 // Channel ID
 
 const APIKey = "AIzaSyD1zP0euN0zVChL9i8rSumRRZmwIcRKywo";
+
 const hankId = "UCOT2iLov0V7Re7ku_3UBtcQ";
 const vlogbrothersId = "UCGaVdbSav8xWuFWTadK6loA"; 
 const stuffId = "UCj1VqrHhDte54oLgPG4xpuQ";
@@ -23,11 +24,12 @@ const kertUploadsId = "UUbtEd1MuY6gd2RpdWqkzXFw";
 
 // COVER VIDS (do not remove!)
 
-async function getLatestVlogVideo() {
+// Hank Green!
+async function getLatestHankVideo() {
   const url =
     `https://www.googleapis.com/youtube/v3/search?` +
     `key=${APIKey}` +
-    `&channelId=${VLOG_CHANNEL_ID}` +
+    `&channelId=${hankId}` +
     `&order=date` +
     `&part=snippet` +
     `&type=video` +
@@ -39,10 +41,117 @@ async function getLatestVlogVideo() {
   const latest = data.items[0];
   const videoId = latest.id.videoId;
 
-  document.getElementById("vlogvideo").src = `https://yout-ube.com/watch?v=${videoId}`;
+  document.getElementById("HankVideo").src = `https://yout-ube.com/watch?v=${videoId}`;
 }
 
 
+//Vlogbrothers!
+async function getLatestVlogVideo() {
+  const url =
+    `https://www.googleapis.com/youtube/v3/search?` +
+    `key=${APIKey}` +
+    `&channelId=${vlogbrothersId}` +
+    `&order=date` +
+    `&part=snippet` +
+    `&type=video` +
+    `&maxResults=1`;
+
+  const response = await fetch(url);
+  const data = await response.json();
+
+  const latest = data.items[0];
+  const videoId = latest.id.videoId;
+
+  document.getElementById("vlogVideo").src = `https://yout-ube.com/watch?v=${videoId}`;
+}
+
+
+//StuffMadeHere!
+async function getLatestStuffVideo() {
+  const url =
+    `https://www.googleapis.com/youtube/v3/search?` +
+    `key=${APIKey}` +
+    `&channelId=${stuffId}` +
+    `&order=date` +
+    `&part=snippet` +
+    `&type=video` +
+    `&maxResults=1`;
+
+  const response = await fetch(url);
+  const data = await response.json();
+
+  const latest = data.items[0];
+  const videoId = latest.id.videoId;
+
+  document.getElementById("stuffVideo").src = `https://yout-ube.com/watch?v=${videoId}`;
+}
+
+
+//David!
+async function getLatestAchuVideo() {
+  const url =
+    `https://www.googleapis.com/youtube/v3/search?` +
+    `key=${APIKey}` +
+    `&channelId=${davidAchuId}` +
+    `&order=date` +
+    `&part=snippet` +
+    `&type=video` +
+    `&maxResults=1`;
+
+  const response = await fetch(url);
+  const data = await response.json();
+
+  const latest = data.items[0];
+  const videoId = latest.id.videoId;
+
+  document.getElementById("AchuVideo").src = `https://yout-ube.com/watch?v=${videoId}`;
+}
+
+
+//Bog!
+async function getLatestBogVideo() {
+  const url =
+    `https://www.googleapis.com/youtube/v3/search?` +
+    `key=${APIKey}` +
+    `&channelId=${bogId}` +
+    `&order=date` +
+    `&part=snippet` +
+    `&type=video` +
+    `&maxResults=1`;
+
+  const response = await fetch(url);
+  const data = await response.json();
+
+  const latest = data.items[0];
+  const videoId = latest.id.videoId;
+
+  document.getElementById("bogVideo").src = `https://yout-ube.com/watch?v=${videoId}`;
+}
+
+
+
+//Morely Kert!
+async function getLatestKertVideo() {
+  const url =
+    `https://www.googleapis.com/youtube/v3/search?` +
+    `key=${APIKey}` +
+    `&channelId=${kertId}` +
+    `&order=date` +
+    `&part=snippet` +
+    `&type=video` +
+    `&maxResults=1`;
+
+  const response = await fetch(url);
+  const data = await response.json();
+
+  const latest = data.items[0];
+  const videoId = latest.id.videoId;
+
+  document.getElementById("kertVideo").src = `https://yout-ube.com/watch?v=${videoId}`;
+}
+
+
+//MULTIPLE VIDEOS
 
 //Hanks channel latest 12 code
 
@@ -77,13 +186,16 @@ async function getLatestHankTwelve() {
 }
 
 
-// Latest StuffMadeHere 12 videos
+if (document.getElementById("hankVideo")) getLatestHankVideo();
+if (document.getElementById("vlogVideo")) getLatestVlogVideo();
+if (document.getElementById("stuffVideo")) getLatestStuffVideo();
+if (document.getElementById("bogVideo")) getLatestBogVideo();
+if (document.getElementById("achuVideo")) getLatestAchuVideo();
+if (document.getElementById("kertVideo")) getLatestKertVideo();
 
-
-
-if (document.getElementById("hankvideo")) getLatestHankVideo();
-if (document.getElementById("vlogvideo")) getLatestVlogVideo();
-if (document.getElementById("stuffvideo")) getLatestStuffVideo();
-if (document.getElementById("hank-list")) getLatestHankTwelve();
-if (document.getElementById("vlog-list")) getLatestVlogTwelve();
-if (document.getElementById("stuff-list")) getLatestStuffTwelve();
+if (document.getElementById("hankTwelve")) getLatestHankTwelve();
+if (document.getElementById("vlogTwelve")) getLatestVlogTwelve();
+if (document.getElementById("stuffTwelve")) getLatestStuffTwelve();
+if (document.getElementById("bogTwelve")) getLatestBogTwelve();
+if (document.getElementById("achuTwelve")) getLatestAchuTwelve();
+if (document.getElementById("kertTwelve")) getLatestKertTwelve();

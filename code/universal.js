@@ -38,7 +38,7 @@ document.getElementById("Egg1")?.addEventListener("click", function() {
 });
 
 
-// Egg 7
+// Egg 2
 
 const allShortcuts = [
   "egg19_found",
