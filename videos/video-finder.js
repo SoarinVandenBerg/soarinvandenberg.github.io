@@ -177,7 +177,7 @@ async function getLatestHankTwelve() {
 
   if (!data.items || data.items.length === 0) return;
 
-  const container = document.getElementById("hank-list");
+  const container = document.getElementById("hankList");
   container.innerHTML = "";
 
   data.items.forEach(item => {
@@ -210,7 +210,7 @@ async function getLatestVlogTwelve() {
 
   if (!data.items || data.items.length === 0) return;
 
-  const container = document.getElementById("hank-list");
+  const container = document.getElementById("vlogList");
   container.innerHTML = "";
 
   data.items.forEach(item => {
@@ -243,7 +243,7 @@ async function getLatestStuffTwelve() {
 
   if (!data.items || data.items.length === 0) return;
 
-  const container = document.getElementById("hank-list");
+  const container = document.getElementById("stuffList");
   container.innerHTML = "";
 
   data.items.forEach(item => {
@@ -276,7 +276,7 @@ async function getLatestAchuTwelve() {
 
   if (!data.items || data.items.length === 0) return;
 
-  const container = document.getElementById("hank-list");
+  const container = document.getElementById("achuList");
   container.innerHTML = "";
 
   data.items.forEach(item => {
@@ -309,7 +309,7 @@ async function getLatestBogTwelve() {
 
   if (!data.items || data.items.length === 0) return;
 
-  const container = document.getElementById("hank-list");
+  const container = document.getElementById("bogList");
   container.innerHTML = "";
 
   data.items.forEach(item => {
@@ -342,7 +342,7 @@ async function getLatestKertTwelve() {
 
   if (!data.items || data.items.length === 0) return;
 
-  const container = document.getElementById("hank-list");
+  const container = document.getElementById("kertList");
   container.innerHTML = "";
 
   data.items.forEach(item => {
