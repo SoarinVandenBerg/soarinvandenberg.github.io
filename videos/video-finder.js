@@ -14,6 +14,7 @@ const kertId = "UCbtEd1MuY6gd2RpdWqkzXFw";
 
 
 // Playlist ID
+
 const hankUploadsId = "UUOT2iLov0V7Re7ku_3UBtcQ";
 const vlogbrothersUploadsId = "UUGaVdbSav8xWuFWTadK6loA"; 
 const stuffUploadsId = "UUj1VqrHhDte54oLgPG4xpuQ";
@@ -25,6 +26,7 @@ const kertUploadsId = "UUbtEd1MuY6gd2RpdWqkzXFw";
 // COVER VIDS (do not remove!)
 
 // Hank Green!
+
 async function getLatestHankVideo() {
   const url =
     `https://www.googleapis.com/youtube/v3/search?` +
@@ -45,7 +47,8 @@ async function getLatestHankVideo() {
 }
 
 
-//Vlogbrothers!
+// Vlogbrothers!
+
 async function getLatestVlogVideo() {
   const url =
     `https://www.googleapis.com/youtube/v3/search?` +
@@ -66,7 +69,8 @@ async function getLatestVlogVideo() {
 }
 
 
-//StuffMadeHere!
+// StuffMadeHere!
+
 async function getLatestStuffVideo() {
   const url =
     `https://www.googleapis.com/youtube/v3/search?` +
@@ -87,7 +91,8 @@ async function getLatestStuffVideo() {
 }
 
 
-//David!
+// David Achu!
+
 async function getLatestAchuVideo() {
   const url =
     `https://www.googleapis.com/youtube/v3/search?` +
@@ -104,11 +109,12 @@ async function getLatestAchuVideo() {
   const latest = data.items[0];
   const videoId = latest.id.videoId;
 
-  document.getElementById("AchuVideo").src = `https://yout-ube.com/watch?v=${videoId}`;
+  document.getElementById("achuVideo").src = `https://yout-ube.com/watch?v=${videoId}`;
 }
 
 
-//Bog!
+// Bog!
+
 async function getLatestBogVideo() {
   const url =
     `https://www.googleapis.com/youtube/v3/search?` +
@@ -130,7 +136,8 @@ async function getLatestBogVideo() {
 
 
 
-//Morely Kert!
+// Morely Kert!
+
 async function getLatestKertVideo() {
   const url =
     `https://www.googleapis.com/youtube/v3/search?` +
@@ -151,15 +158,182 @@ async function getLatestKertVideo() {
 }
 
 
-//MULTIPLE VIDEOS
+// MULTIPLE VIDEOS
 
-//Hanks channel latest 12 code
+
+
+// Hank Green!
 
 async function getLatestHankTwelve() {
   const url =
     `https://www.googleapis.com/youtube/v3/playlistItems?` +
     `key=${APIKey}` +
-    `&playlistId=${HANK_CHANNEL_ID1}` +
+    `&playlistId=${hankUploadsId}` +
+    `&part=snippet` +
+    `&maxResults=12`;
+
+  const response = await fetch(url);
+  const data = await response.json();
+
+  if (!data.items || data.items.length === 0) return;
+
+  const container = document.getElementById("hank-list");
+  container.innerHTML = "";
+
+  data.items.forEach(item => {
+    const videoId = item.snippet.resourceId.videoId;
+
+    const iframe = document.createElement("iframe");
+     
+    iframe.classList.add("video-frame");
+    iframe.allowFullscreen = true;
+    
+    iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
+
+    container.appendChild(iframe);
+  });
+}
+
+
+// Vlogbrothers!
+
+async function getLatestVlogTwelve() {
+  const url =
+    `https://www.googleapis.com/youtube/v3/playlistItems?` +
+    `key=${APIKey}` +
+    `&playlistId=${vlogbrothersUploadsId}` +
+    `&part=snippet` +
+    `&maxResults=12`;
+
+  const response = await fetch(url);
+  const data = await response.json();
+
+  if (!data.items || data.items.length === 0) return;
+
+  const container = document.getElementById("hank-list");
+  container.innerHTML = "";
+
+  data.items.forEach(item => {
+    const videoId = item.snippet.resourceId.videoId;
+
+    const iframe = document.createElement("iframe");
+     
+    iframe.classList.add("video-frame");
+    iframe.allowFullscreen = true;
+    
+    iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
+
+    container.appendChild(iframe);
+  });
+}
+
+
+// Stuff Made Here!
+
+async function getLatestStuffTwelve() {
+  const url =
+    `https://www.googleapis.com/youtube/v3/playlistItems?` +
+    `key=${APIKey}` +
+    `&playlistId=${stuffUploadsId}` +
+    `&part=snippet` +
+    `&maxResults=12`;
+
+  const response = await fetch(url);
+  const data = await response.json();
+
+  if (!data.items || data.items.length === 0) return;
+
+  const container = document.getElementById("hank-list");
+  container.innerHTML = "";
+
+  data.items.forEach(item => {
+    const videoId = item.snippet.resourceId.videoId;
+
+    const iframe = document.createElement("iframe");
+     
+    iframe.classList.add("video-frame");
+    iframe.allowFullscreen = true;
+    
+    iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
+
+    container.appendChild(iframe);
+  });
+}
+
+
+// David Achu
+
+async function getLatestAchuTwelve() {
+  const url =
+    `https://www.googleapis.com/youtube/v3/playlistItems?` +
+    `key=${APIKey}` +
+    `&playlistId=${davidAchuUploadsId}` +
+    `&part=snippet` +
+    `&maxResults=12`;
+
+  const response = await fetch(url);
+  const data = await response.json();
+
+  if (!data.items || data.items.length === 0) return;
+
+  const container = document.getElementById("hank-list");
+  container.innerHTML = "";
+
+  data.items.forEach(item => {
+    const videoId = item.snippet.resourceId.videoId;
+
+    const iframe = document.createElement("iframe");
+     
+    iframe.classList.add("video-frame");
+    iframe.allowFullscreen = true;
+    
+    iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
+
+    container.appendChild(iframe);
+  });
+}
+
+
+// Bog
+
+async function getLatestBogTwelve() {
+  const url =
+    `https://www.googleapis.com/youtube/v3/playlistItems?` +
+    `key=${APIKey}` +
+    `&playlistId=${bogUploadsId}` +
+    `&part=snippet` +
+    `&maxResults=12`;
+
+  const response = await fetch(url);
+  const data = await response.json();
+
+  if (!data.items || data.items.length === 0) return;
+
+  const container = document.getElementById("hank-list");
+  container.innerHTML = "";
+
+  data.items.forEach(item => {
+    const videoId = item.snippet.resourceId.videoId;
+
+    const iframe = document.createElement("iframe");
+     
+    iframe.classList.add("video-frame");
+    iframe.allowFullscreen = true;
+    
+    iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
+
+    container.appendChild(iframe);
+  });
+}
+
+
+// Morely Kert
+
+async function getLatestKertTwelve() {
+  const url =
+    `https://www.googleapis.com/youtube/v3/playlistItems?` +
+    `key=${APIKey}` +
+    `&playlistId=${kertUploadsId}` +
     `&part=snippet` +
     `&maxResults=12`;
 

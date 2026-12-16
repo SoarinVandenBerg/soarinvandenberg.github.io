@@ -101,7 +101,7 @@ document.addEventListener("keydown", (e) => {
 
   //Previous page
 
-  if (e.key === "Escape") {
+  if (e.shiftKey === "Escape") {
     if (window.prev) {
       localStorage.setItem("keyEsc", "true");
       window.location.href = window.prev;
@@ -217,7 +217,7 @@ document.addEventListener("keydown", (e) => {
 
   //Go to home page
 
-  if (e.shiftKey && e.code  === "Escape") {
+  if (e.shiftKey && e.code  === "KeyQ") {
     if (window.devHome) {
       localStorage.setItem("keyHome", "true");
       window.location.href = window.devHome;
