@@ -367,9 +367,9 @@ if (document.getElementById("bogVideo")) getLatestBogVideo();
 if (document.getElementById("achuVideo")) getLatestAchuVideo();
 if (document.getElementById("kertVideo")) getLatestKertVideo();
 
-if (document.getElementById("hankTwelve")) getLatestHankTwelve();
-if (document.getElementById("vlogTwelve")) getLatestVlogTwelve();
-if (document.getElementById("stuffTwelve")) getLatestStuffTwelve();
-if (document.getElementById("bogTwelve")) getLatestBogTwelve();
-if (document.getElementById("achuTwelve")) getLatestAchuTwelve();
-if (document.getElementById("kertTwelve")) getLatestKertTwelve();
+if (document.getElementById("hankList")) getLatestHankTwelve();
+if (document.getElementById("vlogList")) getLatestVlogTwelve();
+if (document.getElementById("stuffList")) getLatestStuffTwelve();
+if (document.getElementById("bogList")) getLatestBogTwelve();
+if (document.getElementById("achuList")) getLatestAchuTwelve();
+if (document.getElementById("kertList")) getLatestKertTwelve();

@@ -180,12 +180,12 @@ iframe {
 .activatedpopupbuttons {
   flex: 1;
   padding: 10px;
-  background: black;
-  color: #00be00;
-  border: 2px solid #00be00;
+  background: #00be00;
+  color: black;
+  border: 2px solid black;
   border-radius: 4px;
   font-family: 'Departure Mono', monospace;
-  cursor: pointer; /* FIX */
+  cursor: pointer;
 }
 
 .pages {
@@ -427,7 +427,16 @@ body.rogue-theme .shinyInvisibleText:hover {
   color: #780606
 }
 
-
+body.rogue-theme .activatedpopupbuttons {
+  flex: 1;
+  padding: 10px;
+  background: #780606;
+  color: #0a0000;
+  border: 2px solid #0a0000;
+  border-radius: 4px;
+  font-family: 'Departure Mono', monospace;
+  cursor: pointer;
+}
 /* Visible Links! */
 
 body.visible-links a {
