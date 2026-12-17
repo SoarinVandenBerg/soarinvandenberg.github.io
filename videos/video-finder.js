@@ -185,7 +185,7 @@ async function getLatestHankTwelve() {
 
     const iframe = document.createElement("iframe");
      
-    iframe.classList.add("video-frame");
+    iframe.classList.add("videoFrame");
     iframe.allowFullscreen = true;
     
     iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
@@ -218,7 +218,7 @@ async function getLatestVlogTwelve() {
 
     const iframe = document.createElement("iframe");
      
-    iframe.classList.add("video-frame");
+    iframe.classList.add("videoFrame");
     iframe.allowFullscreen = true;
     
     iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
@@ -251,7 +251,7 @@ async function getLatestStuffTwelve() {
 
     const iframe = document.createElement("iframe");
      
-    iframe.classList.add("video-frame");
+    iframe.classList.add("videoFrame");
     iframe.allowFullscreen = true;
     
     iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
@@ -284,7 +284,7 @@ async function getLatestAchuTwelve() {
 
     const iframe = document.createElement("iframe");
      
-    iframe.classList.add("video-frame");
+    iframe.classList.add("videoFrame");
     iframe.allowFullscreen = true;
     
     iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
@@ -317,7 +317,7 @@ async function getLatestBogTwelve() {
 
     const iframe = document.createElement("iframe");
      
-    iframe.classList.add("video-frame");
+    iframe.classList.add("videoFrame");
     iframe.allowFullscreen = true;
     
     iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
@@ -350,7 +350,7 @@ async function getLatestKertTwelve() {
 
     const iframe = document.createElement("iframe");
      
-    iframe.classList.add("video-frame");
+    iframe.classList.add("videoFrame");
     iframe.allowFullscreen = true;
     
     iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
