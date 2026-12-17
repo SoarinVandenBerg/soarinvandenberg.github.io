@@ -43,7 +43,7 @@ async function getLatestHankVideo() {
   const latest = data.items[0];
   const videoId = latest.id.videoId;
 
-  document.getElementById("HankVideo").src = `https://yout-ube.com/watch?v=${videoId}`;
+  document.getElementById("hankVideo").src = `https://yout-ube.com/watch?v=${videoId}`;
 }
 
 

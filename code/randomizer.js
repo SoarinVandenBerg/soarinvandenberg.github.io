@@ -29,10 +29,8 @@ const allPages = [
   "https://soarinvandenberg.ca/podcasts/waveform",
   "https://soarinvandenberg.ca/projects/esp-32",
   "https://soarinvandenberg.ca/projects",
-  "https://soarinvandenberg.ca/videos/hankschannel",
   "https://soarinvandenberg.ca/videos",
   "https://soarinvandenberg.ca/videos/searchengine",
-  "https://soarinvandenberg.ca/videos/vlogbrothers",
   "https://soarinvandenberg.ca/404",
   "https://soarinvandenberg.ca/about",
   "https://soarinvandenberg.ca/ai",
@@ -47,8 +45,13 @@ const allPages = [
   "https://soarinvandenberg.ca/cheatcodes",
   "https://soarinvandenberg.ca/guide",
   "https://soarinvandenberg.ca/template",
-  "https://soarinvandenberg.ca/projects/codesprint",
-  "https://soarinvandenberg.ca/settings",
+  "https://soarinvandenberg.ca/projects/codingsprint",
+  "https://soarinvandenberg.ca/videos/hankgreen",
+  "https://soarinvandenberg.ca/videos/davidachu",
+  "https://soarinvandenberg.ca/videos/bog",
+  "https://soarinvandenberg.ca/videos/stuffmadehere",
+  "https://soarinvandenberg.ca/videos/morelykert",
+  "https://soarinvandenberg.ca/videos/vlogbrothers",
 ];
 
 if (randomButton) {

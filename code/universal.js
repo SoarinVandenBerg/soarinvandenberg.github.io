@@ -308,7 +308,7 @@ const allRead = [
   "read43", "read44",
   "read45", "read46",
   "read47", "read48",
-  "read49",
+  "read49", "read50",
 ]
 
 let allPagesRead = allRead.every(key => localStorage.getItem(key));
@@ -565,6 +565,7 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("read47", "true");
     localStorage.setItem("read48", "true");
     localStorage.setItem("read49", "true");
+    localStorage.setItem("read50", "true");
     localStorage.setItem("keyLinks", "true");
     localStorage.setItem("keyEsc", "true");
     localStorage.setItem("keyHome", "true");
