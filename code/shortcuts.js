@@ -1,3 +1,14 @@
+// On mobile code
+
+const ua = navigator.userAgent;
+const isIOS = /iPhone/i.test(ua);
+
+  if (isIOS) {
+    localStorage.setItem("onMobile", "true")
+  }
+  else {
+
+
 // Rogue mode toggle
 
 const themeToggle = document.getElementById("themeToggle");
@@ -226,6 +237,4 @@ document.addEventListener("keydown", (e) => {
 
 });
 
-
-
-
+  }
