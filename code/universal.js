@@ -240,9 +240,6 @@ document.getElementById("site10")?.addEventListener("click", function() {
 document.getElementById("site11")?.addEventListener("click", function() {
   localStorage.setItem("link11", "true");
 });
-document.getElementById("site12")?.addEventListener("click", function() {
-  localStorage.setItem("link12", "true");
-});
 document.getElementById("site13")?.addEventListener("click", function() {
   localStorage.setItem("link13", "true");
 });

@@ -1,15 +1,25 @@
 //I looked up how to do this one so credit to google!!
 
-const API_KEY = "AIzaSyD1zP0euN0zVChL9i8rSumRRZmwIcRKywo";
-const POD_HUMANS_CHANNEL_ID = "UC7QrGBQ7DGv47UXJobHmL1Q";
-const POD_WAVEFORM_CHANNEL_ID = "UCEcrRXW3oEYfUctetZTAWLw";
-const POD_DEARHANKANDJOHN_CHANNEL_ID = "UCldoL0vMV7hkUPIauUY4IjA";
+const APIKey = "AIzaSyD1zP0euN0zVChL9i8rSumRRZmwIcRKywo";
+
+const humansId = "UC7QrGBQ7DGv47UXJobHmL1Q";
+const waveformId = "UCEcrRXW3oEYfUctetZTAWLw";
+const hankAndJohnId = "UCldoL0vMV7hkUPIauUY4IjA";
+const humansUploadsId = "UU7QrGBQ7DGv47UXJobHmL1Q";
+const waveformUploadsId = "UUEcrRXW3oEYfUctetZTAWLw";
+const hankAndJohnUploadsId = "UUldoL0vMV7hkUPIauUY4IjA";
+// wow this really aligned perfectly :)
+
+
+// Cover Videos!
+
+// Humans Cover
 
 async function getLatestHumanVideo() {
   const url =
     `https://www.googleapis.com/youtube/v3/search?` +
-    `key=${API_KEY}` +
-    `&channelId=${POD_HUMANS_CHANNEL_ID}` +
+    `key=${APIKey}` +
+    `&channelId=${humansId}` +
     `&order=date` +
     `&part=snippet` +
     `&type=video` +
@@ -21,14 +31,17 @@ async function getLatestHumanVideo() {
   const latest = data.items[0];
   const videoId = latest.id.videoId;
 
-  document.getElementById("humanvideo").src = `https://yout-ube.com/watch?v=${videoId}`;
+  document.getElementById("humanVideo").src = `https://yout-ube.com/watch?v=${videoId}`;
 }
+
+
+// Waveform Cover
 
 async function getLatestWaveformVideo() {
   const url =
     `https://www.googleapis.com/youtube/v3/search?` +
-    `key=${API_KEY}` +
-    `&channelId=${POD_WAVEFORM_CHANNEL_ID}` +
+    `key=${APIKey}` +
+    `&channelId=${waveformId}` +
     `&order=date` +
     `&part=snippet` +
     `&type=video` +
@@ -40,14 +53,17 @@ async function getLatestWaveformVideo() {
   const latest = data.items[0];
   const videoId = latest.id.videoId;
 
-  document.getElementById("waveformvideo").src = `https://yout-ube.com/watch?v=${videoId}`;
+  document.getElementById("waveformVideo").src = `https://yout-ube.com/watch?v=${videoId}`;
 }
+
+
+// DearHankAndJohn Cover
 
 async function getLatestDearHankVideo() {
   const url =
     `https://www.googleapis.com/youtube/v3/search?` +
-    `key=${API_KEY}` +
-    `&channelId=${POD_DEARHANKANDJOHN_CHANNEL_ID}` +
+    `key=${APIKey}` +
+    `&channelId=${hankAndJohnId}` +
     `&order=date` +
     `&part=snippet` +
     `&type=video` +
@@ -59,17 +75,20 @@ async function getLatestDearHankVideo() {
   const latest = data.items[0];
   const videoId = latest.id.videoId;
 
-  document.getElementById("dearhankvideo").src = `https://yout-ube.com/watch?v=${videoId}`;
+  document.getElementById("hankAndJohnVideo").src = `https://yout-ube.com/watch?v=${videoId}`;
 }
 
 
-const HUMANS_UPLOADS = "UU7QrGBQ7DGv47UXJobHmL1Q";
+// LISTS/MAIN PAGES!
+
+
+// Humans List
 
 async function getLatestHumansTwelve() {
   const url =
     `https://www.googleapis.com/youtube/v3/playlistItems?` +
-    `key=${API_KEY}` +
-    `&playlistId=${HUMANS_UPLOADS}` +
+    `key=${APIKey}` +
+    `&playlistId=${humansUploadsId}` +
     `&part=snippet` +
     `&maxResults=12`;
 
@@ -78,7 +97,7 @@ async function getLatestHumansTwelve() {
 
   if (!data.items || data.items.length === 0) return;
 
-  const container = document.getElementById("humans-list");
+  const container = document.getElementById("humansList");
   container.innerHTML = "";
 
   data.items.forEach(item => {
@@ -86,7 +105,7 @@ async function getLatestHumansTwelve() {
 
     const iframe = document.createElement("iframe");
     
-    iframe.classList.add("video-frame");
+    iframe.classList.add("videoFrame");
     iframe.allowFullscreen = true;
 
     iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
@@ -96,13 +115,13 @@ async function getLatestHumansTwelve() {
 }
 
 
-const WAVEFORM_UPLOADS = "UUEcrRXW3oEYfUctetZTAWLw";
+// Waveform List
 
 async function getLatestWaveformTwelve() {
   const url =
     `https://www.googleapis.com/youtube/v3/playlistItems?` +
-    `key=${API_KEY}` +
-    `&playlistId=${WAVEFORM_UPLOADS}` +
+    `key=${APIKey}` +
+    `&playlistId=${waveformUploadsId}` +
     `&part=snippet` +
     `&maxResults=12`;
 
@@ -111,7 +130,7 @@ async function getLatestWaveformTwelve() {
 
   if (!data.items || data.items.length === 0) return;
 
-  const container = document.getElementById("waveform-list");
+  const container = document.getElementById("waveformList");
   container.innerHTML = "";
 
   data.items.forEach(item => {
@@ -119,7 +138,7 @@ async function getLatestWaveformTwelve() {
 
     const iframe = document.createElement("iframe");
     
-    iframe.classList.add("video-frame");
+    iframe.classList.add("videoFrame");
     iframe.allowFullscreen = true;
 
     iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
@@ -129,13 +148,13 @@ async function getLatestWaveformTwelve() {
 }
 
 
-const DEARHANK_UPLOADS = "UUldoL0vMV7hkUPIauUY4IjA";
+// DearHankAndJohn List
 
 async function getLatestDearHankTwelve() {
   const url =
     `https://www.googleapis.com/youtube/v3/playlistItems?` +
-    `key=${API_KEY}` +
-    `&playlistId=${DEARHANK_UPLOADS}` +
+    `key=${APIKey}` +
+    `&playlistId=${hankAndJohnUploadsId}` +
     `&part=snippet` +
     `&maxResults=12`;
 
@@ -144,7 +163,7 @@ async function getLatestDearHankTwelve() {
 
   if (!data.items || data.items.length === 0) return;
 
-  const container = document.getElementById("dearhank-list");
+  const container = document.getElementById("hankAndJohnList");
   container.innerHTML = "";
 
   data.items.forEach(item => {
@@ -152,7 +171,7 @@ async function getLatestDearHankTwelve() {
 
     const iframe = document.createElement("iframe");
 
-    iframe.classList.add("video-frame");
+    iframe.classList.add("videoFrame");
     iframe.allowFullscreen = true;
     
     iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
@@ -162,12 +181,9 @@ async function getLatestDearHankTwelve() {
 }
 
 
-if (document.getElementById("humans-list")) getLatestHumansTwelve();
-if (document.getElementById("waveform-list")) getLatestWaveformTwelve();
-if (document.getElementById("dearhank-list")) getLatestDearHankTwelve();
-
-
-
-if (document.getElementById("waveformvideo")) getLatestWaveformVideo();
-if (document.getElementById("dearhankvideo")) getLatestDearHankVideo();
-if (document.getElementById("humanvideo")) getLatestHumanVideo();
+if (document.getElementById("humansList")) getLatestHumansTwelve();
+if (document.getElementById("waveformList")) getLatestWaveformTwelve();
+if (document.getElementById("hankAndJohnList")) getLatestDearHankTwelve();
+if (document.getElementById("waveformVideo")) getLatestWaveformVideo();
+if (document.getElementById("hankAndJohnVideo")) getLatestDearHankVideo();
+if (document.getElementById("humansVideo")) getLatestHumanVideo();

@@ -44,7 +44,7 @@ async function loadSearchPage(pageToken) {
 
     const iframe = document.createElement("iframe");
 
-    iframe.classList.add("video-frame");
+    iframe.classList.add("videoFrame");
     iframe.allowFullscreen = true;
 
     iframe.src = `https://yout-ube.com/watch?v=${videoId}`;
