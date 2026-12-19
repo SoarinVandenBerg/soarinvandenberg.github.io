@@ -1,4 +1,4 @@
-let totalEggs = 21;
+let totalEggs = 22;
 let foundEggs = 0;
 
 if (localStorage.getItem("egg1_found")) foundEggs++;
@@ -22,6 +22,7 @@ if (localStorage.getItem("egg18_found")) foundEggs++;
 if (localStorage.getItem("egg19_found")) foundEggs++;
 if (localStorage.getItem("egg20_found")) foundEggs++;
 if (localStorage.getItem("egg21_found")) foundEggs++;
+if (localStorage.getItem("egg22_found")) foundEggs++;
 
 if (foundEggs === 0) {
   document.getElementById("eggListHead").style.display = "none";
@@ -57,6 +58,7 @@ const listEggs = [
   { key: "egg19_found", text: "-Free from Corporation Rim!" },
   { key: "egg20_found", text: "-Visit every project on projects page!" },
   { key: "egg21_found", text: "-Read the pages on the main tree" },
+  { key: "egg22_found", text: "-Find the codeword by looking at the code!" },
 ]
 
 listEggs.forEach(egg => {
@@ -98,6 +100,7 @@ listEggs.forEach(egg => {
     localStorage.removeItem("egg19_found");
     localStorage.removeItem("egg20_found");
     localStorage.removeItem("egg21_found");
+    localStorage.removeItem("egg22_found");
     localStorage.removeItem("visits_index");
     localStorage.removeItem("visited_about");
     localStorage.removeItem("visited_ai");

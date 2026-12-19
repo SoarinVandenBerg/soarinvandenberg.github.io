@@ -134,6 +134,7 @@ const allEggs = [
   "egg19_found",
   "egg20_found",
   "egg21_found",
+  "egg22_found",
 ]
 
 let allEggsFound = allEggs.every(key => localStorage.getItem(key));
@@ -429,6 +430,40 @@ if (allMainPagesRead && !localStorage.getItem("egg21_found")) {
 }
 
 
+// Egg 22
+
+const inspectCode = [
+  "i", "c",
+  "a", "n",
+  "t", "t",
+  "h", "i",
+  "n", "k",
+  "o", "f",
+  "a", "w",
+  "o", "r",
+  "d",
+];
+
+let codePosition = 0;
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === inspectCode[codePosition]) {
+  codePosition++;
+
+  if (codePosition === inspectCode.length) {
+
+    if (!localStorage.getItem("egg22_found")) {
+      localStorage.setItem("egg22_found", "true"); 
+      openEggPopup("egg22_found");
+    }
+    codePosition = 0;
+  }
+} else {
+  codePosition = 0;
+  }
+});
+
+
 // This cheatcode is for testing only! It gives you all of the eggs :D
 
 const cheatCode = [
@@ -465,6 +500,7 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("egg19_found", "true");
     localStorage.setItem("egg20_found", "true");
     localStorage.setItem("egg21_found", "true");
+    localStorage.setItem("egg22_found", "true");
     localStorage.setItem("visits_index", "true");
     localStorage.setItem("visited_about", "true");
     localStorage.setItem("visited_ai", "true");

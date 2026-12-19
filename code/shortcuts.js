@@ -236,5 +236,10 @@ document.addEventListener("keydown", (e) => {
   }
 
 });
+}
 
-  }
+// IDLE GAME REDIRECT
+
+setTimeout(() => {
+  window.location.href = 'https://soarinvandenberg.ca/idle';
+}, 1 * 60 * 1000);
