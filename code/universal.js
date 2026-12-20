@@ -501,7 +501,9 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("egg20_found", "true");
     localStorage.setItem("egg21_found", "true");
     localStorage.setItem("egg22_found", "true");
+    localStorage.setItem("egg23_found", "true");
     localStorage.setItem("visits_index", "true");
+    localStorage.setItem("timeChecks", "true");
     localStorage.setItem("visited_about", "true");
     localStorage.setItem("visited_ai", "true");
     localStorage.setItem("visited_notes", "true");

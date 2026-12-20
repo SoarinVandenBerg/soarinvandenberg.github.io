@@ -23,6 +23,7 @@ if (localStorage.getItem("egg19_found")) foundEggs++;
 if (localStorage.getItem("egg20_found")) foundEggs++;
 if (localStorage.getItem("egg21_found")) foundEggs++;
 if (localStorage.getItem("egg22_found")) foundEggs++;
+if (localStorage.getItem("egg23_found")) foundEggs++;
 
 if (foundEggs === 0) {
   document.getElementById("eggListHead").style.display = "none";
@@ -59,6 +60,7 @@ const listEggs = [
   { key: "egg20_found", text: "-Visit every project on projects page!" },
   { key: "egg21_found", text: "-Read the pages on the main tree" },
   { key: "egg22_found", text: "-Find the codeword by looking at the code!" },
+  { key: "egg23_found", text: "-Check the countdowns page 100 times!" },
 ]
 
 listEggs.forEach(egg => {
@@ -101,6 +103,8 @@ listEggs.forEach(egg => {
     localStorage.removeItem("egg20_found");
     localStorage.removeItem("egg21_found");
     localStorage.removeItem("egg22_found");
+    localStorage.removeItem("egg23_found");
+    localStorage.removeItem("timeChecks");
     localStorage.removeItem("visits_index");
     localStorage.removeItem("visited_about");
     localStorage.removeItem("visited_ai");

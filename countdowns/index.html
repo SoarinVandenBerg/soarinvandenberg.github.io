@@ -100,6 +100,16 @@
         localStorage.setItem("count3", "true");
       </script>
       <script>
+        let visits = Number(localStorage.getItem("timeChecks") || 0);
+        visits++;
+        localStorage.setItem("timeChecks", visits);
+
+        if (visits >= 100 && !localStorage.getItem("egg23_found")) {
+          localStorage.setItem("egg23_found", "true");
+          openEggPopup("egg23_found");
+        }
+      </script>
+      <script>
         window.addEventListener("scroll", function() {
         const scrolledTo = window.scrollY + window.innerHeight; 
         const pageHeight = document.documentElement.scrollHeight;

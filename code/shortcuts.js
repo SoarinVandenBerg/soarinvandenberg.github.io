@@ -242,4 +242,4 @@ document.addEventListener("keydown", (e) => {
 
 setTimeout(() => {
   window.location.href = 'https://soarinvandenberg.ca/idle';
-}, 1 * 60 * 1000);
+}, 100 * 60 * 1000);
