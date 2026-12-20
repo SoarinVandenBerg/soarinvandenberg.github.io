@@ -584,7 +584,7 @@ safeSet("countdown12", display);
 
 // Time left until break
 
-const breakFreedom = new Date("December 18, 2026 15:10:00");
+const breakFreedom = new Date("January 4, 2027 8:40:00");
 
 setInterval(() => {
   const now3 = new Date();
