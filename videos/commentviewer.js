@@ -53,7 +53,7 @@ async function loadCommentsPage(pageToken) {
     const text = item.snippet.topLevelComment.snippet.textOriginal;
 
     const commentDiv = document.createElement("div");
-    commentDiv.classList.add("blog");
+    commentDiv.classList.add("notes");
     if (index < sortedItems.length - 1) {
     commentDiv.style.marginBottom = "1em";
     }
