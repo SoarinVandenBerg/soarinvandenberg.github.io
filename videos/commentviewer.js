@@ -8,7 +8,7 @@
 const APIKey = "AIzaSyD1zP0euN0zVChL9i8rSumRRZmwIcRKywo";
 
 let nextPageToken = null;
-let prevPageToken = null;
+let PageToken = null;
 let lastVideoId = "";
 
 document.getElementById("commentSearchBox").addEventListener("keydown", async function(e) {
@@ -49,14 +49,17 @@ async function loadCommentsPage(pageToken) {
   const results = document.getElementById("results");
   results.innerHTML = "";
 
-  sortedItems.forEach(item => {
+  sortedItems.forEach((item, index) => {
     const text = item.snippet.topLevelComment.snippet.textOriginal;
 
-    const p = document.createElement("p");
-    p.classList.add("commentText");
-    p.textContent = text;
+    const commentDiv = document.createElement("div");
+    commentDiv.classList.add("blog");
+    if (index < sortedItems.length - 1) {
+    commentDiv.style.marginBottom = "1em";
+    }
 
-    results.appendChild(p);
+    commentDiv.appendChild(p);
+    results.appendChild(commentDiv);
   });
 
   document.getElementById("nextBtn").style.display = nextPageToken ? "inline-block" : "none";
