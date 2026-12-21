@@ -60,12 +60,12 @@ if (randomButton) {
      clicks++;
      localStorage.setItem("randomVisits", clicks);
 
-    if (clicks >= 25 && !localStorage.getItem("egg18_found")) {
-    localStorage.setItem("egg18_found", "true");
+    if (clicks >= 25 && !localStorage.getItem("egg18Found")) {
+    localStorage.setItem("egg18Found", "true");
 
       if (typeof openEggPopup === "function") {
         e.preventDefault();
-        openEggPopup("egg18_found");
+        openEggPopup("egg18Found");
 
         return;
       }

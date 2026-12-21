@@ -22,9 +22,9 @@
     <p class="text"><a href="https://soarinvandenberg.ca"><-- Exit</a></p>
       <script>
         document.getElementById("toggle01")?.addEventListener("click", () => {
-              if (!localStorage.getItem("egg19_found")) {
-                localStorage.setItem("egg19_found", "true")
-                localStorage.setItem("popupReload", "egg19_found", "true")
+              if (!localStorage.getItem("egg19Found")) {
+                localStorage.setItem("egg19Found", "true")
+                localStorage.setItem("popupReload", "egg19Found", "true")
               }
                 
               document.body.classList.toggle("rogue-theme");

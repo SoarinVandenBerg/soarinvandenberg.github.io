@@ -1,29 +1,29 @@
 let totalEggs = 22;
 let foundEggs = 0;
 
-if (localStorage.getItem("egg1_found")) foundEggs++;
-if (localStorage.getItem("egg2_found")) foundEggs++;
-if (localStorage.getItem("egg3_found")) foundEggs++;
-if (localStorage.getItem("egg4_found")) foundEggs++;
-if (localStorage.getItem("egg5_found")) foundEggs++;
-if (localStorage.getItem("egg6_found")) foundEggs++;
-if (localStorage.getItem("egg7_found")) foundEggs++;
-if (localStorage.getItem("egg8_found")) foundEggs++;
-if (localStorage.getItem("egg9_found")) foundEggs++;
-if (localStorage.getItem("egg10_found")) foundEggs++;
-if (localStorage.getItem("egg11_found")) foundEggs++;
-if (localStorage.getItem("egg12_found")) foundEggs++;
-if (localStorage.getItem("egg13_found")) foundEggs++;
-if (localStorage.getItem("egg14_found")) foundEggs++;
-if (localStorage.getItem("egg15_found")) foundEggs++;
-if (localStorage.getItem("egg16_found")) foundEggs++;
-if (localStorage.getItem("egg17_found")) foundEggs++;
-if (localStorage.getItem("egg18_found")) foundEggs++;
-if (localStorage.getItem("egg19_found")) foundEggs++;
-if (localStorage.getItem("egg20_found")) foundEggs++;
-if (localStorage.getItem("egg21_found")) foundEggs++;
-if (localStorage.getItem("egg22_found")) foundEggs++;
-if (localStorage.getItem("egg23_found")) foundEggs++;
+if (localStorage.getItem("egg1Found")) foundEggs++;
+if (localStorage.getItem("egg2Found")) foundEggs++;
+if (localStorage.getItem("egg3Found")) foundEggs++;
+if (localStorage.getItem("egg4Found")) foundEggs++;
+if (localStorage.getItem("egg5Found")) foundEggs++;
+if (localStorage.getItem("egg6Found")) foundEggs++;
+if (localStorage.getItem("egg7Found")) foundEggs++;
+if (localStorage.getItem("egg8Found")) foundEggs++;
+if (localStorage.getItem("egg9Found")) foundEggs++;
+if (localStorage.getItem("egg10Found")) foundEggs++;
+if (localStorage.getItem("egg11Found")) foundEggs++;
+if (localStorage.getItem("egg12Found")) foundEggs++;
+if (localStorage.getItem("egg13Found")) foundEggs++;
+if (localStorage.getItem("egg14Found")) foundEggs++;
+if (localStorage.getItem("egg15Found")) foundEggs++;
+if (localStorage.getItem("egg16Found")) foundEggs++;
+if (localStorage.getItem("egg17Found")) foundEggs++;
+if (localStorage.getItem("egg18Found")) foundEggs++;
+if (localStorage.getItem("egg19Found")) foundEggs++;
+if (localStorage.getItem("egg20Found")) foundEggs++;
+if (localStorage.getItem("egg21Found")) foundEggs++;
+if (localStorage.getItem("egg22Found")) foundEggs++;
+if (localStorage.getItem("egg23Found")) foundEggs++;
 
 if (foundEggs === 0) {
   document.getElementById("eggListHead").style.display = "none";
@@ -38,29 +38,29 @@ document.getElementById("eggCount").innerText =
 let list = document.getElementById("eggList");
 
 const listEggs = [
-  { key: "egg1_found", text: "-The bottom-right button" },
-  { key: "egg2_found", text: "-Use every available shortcut!" },
-  { key: "egg3_found", text: "-Go to every separate countdown!" },
-  { key: "egg4_found", text: "-Find the typo in the book reviews" },
-  { key: "egg5_found", text: "-Beat the easter egg game!" },
-  { key: "egg6_found", text: "-Visit a page that doesn't exist" },
-  { key: "egg7_found", text: "-Easter egg for getting them all!" },
-  { key: "egg8_found", text: "-Type the Konami code to unlock" },
-  { key: "egg9_found", text: "-Visit the site 25 times!" },
-  { key: "egg10_found", text: "-Type 42, the answer to everything" },
-  { key: "egg11_found", text: "-Find the egg in the notes page" },
-  { key: "egg12_found", text: "-Click on every link in the links" },
-  { key: "egg13_found", text: "-Read every page on the site! (41 total)" },
-  { key: "egg14_found", text: "-Find the original link to this page" },
-  { key: "egg15_found", text: "-Scroll to the end of the books" },
-  { key: "egg16_found", text: "-Archivist! Explore the forgotten pages" },
-  { key: "egg17_found", text: "-It should say soarin is stew pid instead" },
-  { key: "egg18_found", text: "-Gambling addict! Press random 25 times!" },
-  { key: "egg19_found", text: "-Free from Corporation Rim!" },
-  { key: "egg20_found", text: "-Visit every project on projects page!" },
-  { key: "egg21_found", text: "-Read the pages on the main tree" },
-  { key: "egg22_found", text: "-Find the codeword by looking at the code!" },
-  { key: "egg23_found", text: "-Check the countdowns page 100 times!" },
+  { key: "egg1Found", text: "-The bottom-right button" },
+  { key: "egg2Found", text: "-Use every available shortcut!" },
+  { key: "egg3Found", text: "-Go to every separate countdown!" },
+  { key: "egg4Found", text: "-Find the typo in the book reviews" },
+  { key: "egg5Found", text: "-Beat the easter egg game!" },
+  { key: "egg6Found", text: "-Visit a page that doesn't exist" },
+  { key: "egg7Found", text: "-Easter egg for getting them all!" },
+  { key: "egg8Found", text: "-Type the Konami code to unlock" },
+  { key: "egg9Found", text: "-Visit the site 25 times!" },
+  { key: "egg10Found", text: "-Type 42, the answer to everything" },
+  { key: "egg11Found", text: "-Find the egg in the notes page" },
+  { key: "egg12Found", text: "-Click on every link in the links" },
+  { key: "egg13Found", text: "-Read every page on the site! (41 total)" },
+  { key: "egg14Found", text: "-Find the original link to this page" },
+  { key: "egg15Found", text: "-Scroll to the end of the books" },
+  { key: "egg16Found", text: "-Archivist! Explore the forgotten pages" },
+  { key: "egg17Found", text: "-It should say soarin is stew pid instead" },
+  { key: "egg18Found", text: "-Gambling addict! Press random 25 times!" },
+  { key: "egg19Found", text: "-Free from Corporation Rim!" },
+  { key: "egg20Found", text: "-Visit every project on projects page!" },
+  { key: "egg21Found", text: "-Read the pages on the main tree" },
+  { key: "egg22Found", text: "-Find the codeword by looking at the code!" },
+  { key: "egg23Found", text: "-Check the countdowns page 100 times!" },
 ]
 
 listEggs.forEach(egg => {
@@ -81,29 +81,29 @@ listEggs.forEach(egg => {
     yesBtn.onclick = () => {
       overlay.style.display = "none";
 
-    localStorage.removeItem("egg1_found");
-    localStorage.removeItem("egg2_found");
-    localStorage.removeItem("egg3_found");
-    localStorage.removeItem("egg4_found");
-    localStorage.removeItem("egg5_found");
-    localStorage.removeItem("egg6_found");
-    localStorage.removeItem("egg7_found");
-    localStorage.removeItem("egg8_found");
-    localStorage.removeItem("egg9_found");
-    localStorage.removeItem("egg10_found");
-    localStorage.removeItem("egg11_found");
-    localStorage.removeItem("egg12_found");
-    localStorage.removeItem("egg13_found");
-    localStorage.removeItem("egg14_found");
-    localStorage.removeItem("egg15_found");
-    localStorage.removeItem("egg16_found");
-    localStorage.removeItem("egg17_found");
-    localStorage.removeItem("egg18_found");
-    localStorage.removeItem("egg19_found");
-    localStorage.removeItem("egg20_found");
-    localStorage.removeItem("egg21_found");
-    localStorage.removeItem("egg22_found");
-    localStorage.removeItem("egg23_found");
+    localStorage.removeItem("egg1Found");
+    localStorage.removeItem("egg2Found");
+    localStorage.removeItem("egg3Found");
+    localStorage.removeItem("egg4Found");
+    localStorage.removeItem("egg5Found");
+    localStorage.removeItem("egg6Found");
+    localStorage.removeItem("egg7Found");
+    localStorage.removeItem("egg8Found");
+    localStorage.removeItem("egg9Found");
+    localStorage.removeItem("egg10Found");
+    localStorage.removeItem("egg11Found");
+    localStorage.removeItem("egg12Found");
+    localStorage.removeItem("egg13Found");
+    localStorage.removeItem("egg14Found");
+    localStorage.removeItem("egg15Found");
+    localStorage.removeItem("egg16Found");
+    localStorage.removeItem("egg17Found");
+    localStorage.removeItem("egg18Found");
+    localStorage.removeItem("egg19Found");
+    localStorage.removeItem("egg20Found");
+    localStorage.removeItem("egg21Found");
+    localStorage.removeItem("egg22Found");
+    localStorage.removeItem("egg23Found");
     localStorage.removeItem("timeChecks");
     localStorage.removeItem("visits_index");
     localStorage.removeItem("visited_about");

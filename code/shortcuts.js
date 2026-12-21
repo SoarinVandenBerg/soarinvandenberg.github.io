@@ -49,9 +49,9 @@ document.addEventListener("keydown", (e) => {
 
   if (roguePosition === rogueMode.length) {
 
-    if (!localStorage.getItem("egg19_found")) {
-      localStorage.setItem("egg19_found", "true")
-      localStorage.setItem("popupReload", "egg19_found", "true")
+    if (!localStorage.getItem("egg19Found")) {
+      localStorage.setItem("egg19Found", "true")
+      localStorage.setItem("popupReload", "egg19Found", "true")
     }
       
     document.body.classList.toggle("rogue-theme");

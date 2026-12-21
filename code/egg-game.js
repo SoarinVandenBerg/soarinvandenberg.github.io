@@ -81,8 +81,8 @@ const redSprite = "https://soarinvandenberg.ca/clutter/redclickygame.png";
     if (eggGame.sprites.length === 0) {
       eggGame.active = false;
       cancelAnimationFrame(eggGame.animId);
-      localStorage.setItem("egg5_found", "true");
-      openEggPopup("egg5_found");
+      localStorage.setItem("egg5Found", "true");
+      openEggPopup("egg5Found");
     }
   }
 

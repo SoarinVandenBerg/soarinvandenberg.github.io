@@ -2,9 +2,9 @@
 
 /* MAKE SURE TO ADD TO EVERY EGG's CODE:
 
-if (!localStorage.getItem("eggX_found")) {
-      localStorage.setItem("eggX_found", "true")
-      localStorage.setItem("popupReload", "eggX_found", "true")
+if (!localStorage.getItem("eggXFound")) {
+      localStorage.setItem("eggXFound", "true")
+      localStorage.setItem("popupReload", "eggXFound", "true")
     }
 
 */
@@ -33,15 +33,15 @@ function openEggPopup(eggkey) {
 // Egg 1
 
 document.getElementById("Egg1")?.addEventListener("click", function() {
-  localStorage.setItem("egg1_found", "true");
-  openEggPopup("egg1_found");
+  localStorage.setItem("egg1Found", "true");
+  openEggPopup("egg1Found");
 });
 
 
 // Egg 2
 
 const allShortcuts = [
-  "egg19_found",
+  "egg19Found",
   "keyLinks",
   "keyEsc",
   "keyHome",
@@ -58,9 +58,9 @@ const allShortcuts = [
 ]
 
 let allShortcutsFound = allShortcuts.every(key => localStorage.getItem(key));
-if (allShortcutsFound && !localStorage.getItem("egg2_found")) {
-  localStorage.setItem("egg2_found", "true");
-  openEggPopup("egg2_found");
+if (allShortcutsFound && !localStorage.getItem("egg2Found")) {
+  localStorage.setItem("egg2Found", "true");
+  openEggPopup("egg2Found");
 }
 
 
@@ -84,9 +84,9 @@ const countdownPages = [
 ];
 
 let allCountVisited = countdownPages.every(key => localStorage.getItem(key));
-if (allCountVisited && !localStorage.getItem("egg3_found")) {
-  localStorage.setItem("egg3_found", "true");
-  localStorage.setItem("popupReload", "egg3_found");
+if (allCountVisited && !localStorage.getItem("egg3Found")) {
+  localStorage.setItem("egg3Found", "true");
+  localStorage.setItem("popupReload", "egg3Found");
   location.reload();
 }
 
@@ -94,8 +94,8 @@ if (allCountVisited && !localStorage.getItem("egg3_found")) {
 // Egg 4
 
 document.getElementById("Egg4")?.addEventListener("click", function() {
-  localStorage.setItem("egg4_found", "true");
-  openEggPopup("egg4_found");
+  localStorage.setItem("egg4Found", "true");
+  openEggPopup("egg4Found");
 });
 
 
@@ -104,9 +104,9 @@ document.getElementById("Egg4")?.addEventListener("click", function() {
 const brokenPage = ["visited_404"];
 
 let brokenVisited = brokenPage.every(key => localStorage.getItem(key));
-if (brokenVisited && !localStorage.getItem("egg6_found")) {
-  localStorage.setItem("egg6_found", "true");
-  localStorage.setItem("popupReload", "egg6_found");
+if (brokenVisited && !localStorage.getItem("egg6Found")) {
+  localStorage.setItem("egg6Found", "true");
+  localStorage.setItem("popupReload", "egg6Found");
   location.reload();
 }
 
@@ -114,33 +114,33 @@ if (brokenVisited && !localStorage.getItem("egg6_found")) {
 // Egg 7
 
 const allEggs = [
-  "egg1_found",
-  "egg2_found",
-  "egg3_found",
-  "egg4_found",
-  "egg5_found",
-  "egg6_found",
-  "egg8_found",
-  "egg9_found",
-  "egg10_found",
-  "egg11_found",
-  "egg12_found",
-  "egg13_found",
-  "egg14_found",
-  "egg15_found",
-  "egg16_found",
-  "egg17_found",
-  "egg18_found",
-  "egg19_found",
-  "egg20_found",
-  "egg21_found",
-  "egg22_found",
+  "egg1Found",
+  "egg2Found",
+  "egg3Found",
+  "egg4Found",
+  "egg5Found",
+  "egg6Found",
+  "egg8Found",
+  "egg9Found",
+  "egg10Found",
+  "egg11Found",
+  "egg12Found",
+  "egg13Found",
+  "egg14Found",
+  "egg15Found",
+  "egg16Found",
+  "egg17Found",
+  "egg18Found",
+  "egg19Found",
+  "egg20Found",
+  "egg21Found",
+  "egg22Found",
 ]
 
 let allEggsFound = allEggs.every(key => localStorage.getItem(key));
-if (allEggsFound && !localStorage.getItem("egg7_found")) {
-  localStorage.setItem("egg7_found", "true");
-  openEggPopup("egg7_found");
+if (allEggsFound && !localStorage.getItem("egg7Found")) {
+  localStorage.setItem("egg7Found", "true");
+  openEggPopup("egg7Found");
 }
 
 
@@ -161,9 +161,9 @@ document.addEventListener("keydown", (e) => {
   konamiPosition++;
 
   if (konamiPosition === konamiCode.length) {
-    if (!localStorage.getItem("egg8_found")) {
-      localStorage.setItem("egg8_found", "true"); 
-      openEggPopup("egg8_found");
+    if (!localStorage.getItem("egg8Found")) {
+      localStorage.setItem("egg8Found", "true"); 
+      openEggPopup("egg8Found");
     }
     konamiPosition = 0;
   }
@@ -186,9 +186,9 @@ document.addEventListener("keydown", (e) => {
     ansPos++;
 
     if (ansPos === ansLife.length) {
-    if (!localStorage.getItem("egg10_found")) {
-      localStorage.setItem("egg10_found", "true"); 
-      openEggPopup("egg10_found");
+    if (!localStorage.getItem("egg10Found")) {
+      localStorage.setItem("egg10Found", "true"); 
+      openEggPopup("egg10Found");
     }
     ansPos = 0;
   }
@@ -201,8 +201,8 @@ document.addEventListener("keydown", (e) => {
  // Egg 11
 
 document.getElementById("Egg11")?.addEventListener("click", function() {
-  localStorage.setItem("egg11_found", "true");
-  openEggPopup("egg11_found");
+  localStorage.setItem("egg11Found", "true");
+  openEggPopup("egg11Found");
 });
 
 
@@ -272,9 +272,9 @@ document.getElementById("site13")?.addEventListener("click", function() {
 ];
 
 let allLinkVisited = linkPages.every(key => localStorage.getItem(key));
-if (allLinkVisited && !localStorage.getItem("egg12_found")) {
-  localStorage.setItem("egg12_found", "true");
-  localStorage.setItem("popupReload", "egg12_found");
+if (allLinkVisited && !localStorage.getItem("egg12Found")) {
+  localStorage.setItem("egg12Found", "true");
+  localStorage.setItem("popupReload", "egg12Found");
   location.reload();
 }
 
@@ -310,9 +310,9 @@ const allRead = [
 ]
 
 let allPagesRead = allRead.every(key => localStorage.getItem(key));
-if (allPagesRead && !localStorage.getItem("egg13_found")) {
-  localStorage.setItem("egg13_found", "true");
-  localStorage.setItem("popupReload", "egg13_found");
+if (allPagesRead && !localStorage.getItem("egg13Found")) {
+  localStorage.setItem("egg13Found", "true");
+  localStorage.setItem("popupReload", "egg13Found");
   location.reload();
 }
 
@@ -331,9 +331,9 @@ const easterEggs = document.querySelectorAll('.egg a');
 
   easterEggs.forEach(egg => {
     egg.addEventListener('click', (e) => {
-      if (!localStorage.getItem('egg14_found')) {
+      if (!localStorage.getItem('egg14Found')) {
         e.preventDefault();
-        openEggPopup('egg14_found');
+        openEggPopup('egg14Found');
       }
     });
   });
@@ -351,9 +351,9 @@ const OldPages = [
 ];
 
 let allOldVisited = OldPages.every(key => localStorage.getItem(key));
-if (allOldVisited && !localStorage.getItem("egg16_found")) {
-  localStorage.setItem("egg16_found", "true");
-  localStorage.setItem("popupReload", "egg16_found");
+if (allOldVisited && !localStorage.getItem("egg16Found")) {
+  localStorage.setItem("egg16Found", "true");
+  localStorage.setItem("popupReload", "egg16Found");
   location.reload();
 }
 
@@ -379,9 +379,9 @@ document.addEventListener("keydown", (e) => {
 
   if (gavriilPosition === gavriilCode.length) {
 
-    if (!localStorage.getItem("egg17_found")) {
-      localStorage.setItem("egg17_found", "true"); 
-      openEggPopup("egg17_found");
+    if (!localStorage.getItem("egg17Found")) {
+      localStorage.setItem("egg17Found", "true"); 
+      openEggPopup("egg17Found");
     }
     gavriilPosition = 0;
   }
@@ -401,9 +401,9 @@ const allProjects = [
 ];
 
 let allProjectsVisited = allProjects.every(key => localStorage.getItem(key));
-if (allProjectsVisited && !localStorage.getItem("egg20_found")) {
-  localStorage.setItem("egg20_found", "true");
-  localStorage.setItem("popupReload", "egg20_found");
+if (allProjectsVisited && !localStorage.getItem("egg20Found")) {
+  localStorage.setItem("egg20Found", "true");
+  localStorage.setItem("popupReload", "egg20Found");
   location.reload();
 }
 
@@ -423,9 +423,9 @@ const allMainRead = [
 ];
 
 let allMainPagesRead = allMainRead.every(key => localStorage.getItem(key));
-if (allMainPagesRead && !localStorage.getItem("egg21_found")) {
-  localStorage.setItem("egg21_found", "true");
-  localStorage.setItem("popupReload", "egg21_found");
+if (allMainPagesRead && !localStorage.getItem("egg21Found")) {
+  localStorage.setItem("egg21Found", "true");
+  localStorage.setItem("popupReload", "egg21Found");
   location.reload();
 }
 
@@ -452,9 +452,9 @@ document.addEventListener("keydown", (e) => {
 
   if (codePosition === inspectCode.length) {
 
-    if (!localStorage.getItem("egg22_found")) {
-      localStorage.setItem("egg22_found", "true"); 
-      openEggPopup("egg22_found");
+    if (!localStorage.getItem("egg22Found")) {
+      localStorage.setItem("egg22Found", "true"); 
+      openEggPopup("egg22Found");
     }
     codePosition = 0;
   }
@@ -479,29 +479,29 @@ if (e.key === cheatCode[cheatPosition]) {
   cheatPosition++;
 
   if (cheatPosition === cheatCode.length) {
-    localStorage.setItem("egg1_found", "true");
-    localStorage.setItem("egg2_found", "true");
-    localStorage.setItem("egg3_found", "true");
-    localStorage.setItem("egg4_found", "true");
-    localStorage.setItem("egg5_found", "true");
-    localStorage.setItem("egg6_found", "true");
-    localStorage.setItem("egg7_found", "true");
-    localStorage.setItem("egg8_found", "true");
-    localStorage.setItem("egg9_found", "true");
-    localStorage.setItem("egg10_found", "true");
-    localStorage.setItem("egg11_found", "true");
-    localStorage.setItem("egg12_found", "true");
-    localStorage.setItem("egg13_found", "true");
-    localStorage.setItem("egg14_found", "true");
-    localStorage.setItem("egg15_found", "true");
-    localStorage.setItem("egg16_found", "true");
-    localStorage.setItem("egg17_found", "true");
-    localStorage.setItem("egg18_found", "true");
-    localStorage.setItem("egg19_found", "true");
-    localStorage.setItem("egg20_found", "true");
-    localStorage.setItem("egg21_found", "true");
-    localStorage.setItem("egg22_found", "true");
-    localStorage.setItem("egg23_found", "true");
+    localStorage.setItem("egg1Found", "true");
+    localStorage.setItem("egg2Found", "true");
+    localStorage.setItem("egg3Found", "true");
+    localStorage.setItem("egg4Found", "true");
+    localStorage.setItem("egg5Found", "true");
+    localStorage.setItem("egg6Found", "true");
+    localStorage.setItem("egg7Found", "true");
+    localStorage.setItem("egg8Found", "true");
+    localStorage.setItem("egg9Found", "true");
+    localStorage.setItem("egg10Found", "true");
+    localStorage.setItem("egg11Found", "true");
+    localStorage.setItem("egg12Found", "true");
+    localStorage.setItem("egg13Found", "true");
+    localStorage.setItem("egg14Found", "true");
+    localStorage.setItem("egg15Found", "true");
+    localStorage.setItem("egg16Found", "true");
+    localStorage.setItem("egg17Found", "true");
+    localStorage.setItem("egg18Found", "true");
+    localStorage.setItem("egg19Found", "true");
+    localStorage.setItem("egg20Found", "true");
+    localStorage.setItem("egg21Found", "true");
+    localStorage.setItem("egg22Found", "true");
+    localStorage.setItem("egg23Found", "true");
     localStorage.setItem("visits_index", "true");
     localStorage.setItem("timeChecks", "true");
     localStorage.setItem("visited_about", "true");
