@@ -68,7 +68,7 @@ if (allShortcutsFound && !localStorage.getItem("egg2Found")) {
 // Egg 3
 
 const countdownPages = [
-  "visited_countdowns",
+  "visitedCountdowns",
   "count01",
   "count02",
   "count03",
@@ -101,7 +101,7 @@ document.getElementById("Egg4")?.addEventListener("click", function() {
 
 // Egg 6
 
-const brokenPage = ["visited_404"];
+const brokenPage = ["visited404"];
 
 let brokenVisited = brokenPage.every(key => localStorage.getItem(key));
 if (brokenVisited && !localStorage.getItem("egg6Found")) {
@@ -135,6 +135,7 @@ const allEggs = [
   "egg20Found",
   "egg21Found",
   "egg22Found",
+  "egg23Found",
 ]
 
 let allEggsFound = allEggs.every(key => localStorage.getItem(key));
@@ -260,15 +261,15 @@ document.getElementById("site13")?.addEventListener("click", function() {
   "link12",
   "link13",
   "link14",
-  "visited_about",
-  "visited_notes",
-  "visited_books",
-  "visited_contact",
-  "visited_countdowns",
-  "visited_index",
-  "visited_pages",
-  "visited_projects",
-  "visited_links",
+  "visitedAbout",
+  "visitedNotes",
+  "visitedBooks",
+  "visitedContact",
+  "visitedCountdowns",
+  "visitedIndex",
+  "visitedPages",
+  "visitedProjects",
+  "visitedLinks",
 ];
 
 let allLinkVisited = linkPages.every(key => localStorage.getItem(key));
@@ -394,10 +395,10 @@ document.addEventListener("keydown", (e) => {
 // Egg 20
 
 const allProjects = [
-  "visited_books_project",
-  "visited_projects_index",
-  "visited_esp-32_project",
-  "visited_codingsprint_project",
+  "visitedBooksProject",
+  "visitedProjectsIndex",
+  "visitedESP-32Project",
+  "visitedCodingsprintProject",
 ];
 
 let allProjectsVisited = allProjects.every(key => localStorage.getItem(key));
@@ -502,31 +503,30 @@ if (e.key === cheatCode[cheatPosition]) {
     localStorage.setItem("egg21Found", "true");
     localStorage.setItem("egg22Found", "true");
     localStorage.setItem("egg23Found", "true");
-    localStorage.setItem("visits_index", "true");
+    localStorage.setItem("visitsIndex", "true");
     localStorage.setItem("timeChecks", "true");
-    localStorage.setItem("visited_about", "true");
-    localStorage.setItem("visited_ai", "true");
-    localStorage.setItem("visited_notes", "true");
-    localStorage.setItem("visited_books", "true");
-    localStorage.setItem("visited_contact", "true");
-    localStorage.setItem("visited_guestbook", "true");
-    localStorage.setItem("visited_countdowns", "true");
-    localStorage.setItem("visited_index", "true");
-    localStorage.setItem("visited_pages", "true");
-    localStorage.setItem("visited_projects", "true");
-    localStorage.setItem("visited_404", "true");
-    localStorage.setItem("visited_guide", "true");
-    localStorage.setItem("visited_links", "true");
+    localStorage.setItem("visitedAbout", "true");
+    localStorage.setItem("visitedAI", "true");
+    localStorage.setItem("visitedNotes", "true");
+    localStorage.setItem("visitedBooks", "true");
+    localStorage.setItem("visitedContact", "true");
+    localStorage.setItem("visitedCountdowns", "true");
+    localStorage.setItem("visitedIndex", "true");
+    localStorage.setItem("visitedPages", "true");
+    localStorage.setItem("visitedProjects", "true");
+    localStorage.setItem("visited404", "true");
+    localStorage.setItem("visitedGuide", "true");
+    localStorage.setItem("visitedLinks", "true");
     localStorage.setItem("OldIndex", "true");
     localStorage.setItem("OldAI", "true");
     localStorage.setItem("OldESP-32", "true");
     localStorage.setItem("OldNotes", "true");
     localStorage.setItem("OldBooks", "true");
     localStorage.setItem("gamblingVisits", "true");
-    localStorage.setItem("visited_codingsprint_project", "true");
-    localStorage.setItem("visited_projects_index", "true");
-    localStorage.setItem("visited_books_project", "true");
-    localStorage.setItem("visited_codingsprint_project", "true");
+    localStorage.setItem("visitedCodingsprintProject", "true");
+    localStorage.setItem("visitedProjectsIndex", "true");
+    localStorage.setItem("visitedBooksProject", "true");
+    localStorage.setItem("visitedCodingsprintProject", "true");
     localStorage.setItem("count01", "true");
     localStorage.setItem("count02", "true");
     localStorage.setItem("count03", "true");

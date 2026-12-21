@@ -71,13 +71,13 @@
           });
       </script>
       <script>
-        localStorage.setItem("visited_index", "true");
+        localStorage.setItem("visitedIndex", "true");
       </script>
       <script>
         // Egg 9 (keep here)
-        let visits = Number(localStorage.getItem("visits_index") || 0);
+        let visits = Number(localStorage.getItem("visitsIndex") || 0);
         visits++;
-        localStorage.setItem("visits_index", visits);
+        localStorage.setItem("visitsIndex", visits);
 
         if (visits >= 25 && !localStorage.getItem("egg9Found")) {
           localStorage.setItem("egg9Found", "true");

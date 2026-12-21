@@ -3,7 +3,7 @@
 
 // Search engine
 
-const API_KEY = "AIzaSyD1zP0euN0zVChL9i8rSumRRZmwIcRKywo";
+const APIKey = "AIzaSyD1zP0euN0zVChL9i8rSumRRZmwIcRKywo";
 
 let nextPageToken = null;
 let prevPageToken = null;
@@ -23,7 +23,7 @@ document.getElementById("searchBox").addEventListener("keydown", async function(
 async function loadSearchPage(pageToken) {
   const url =
     `https://www.googleapis.com/youtube/v3/search?` +
-    `key=${API_KEY}` +
+    `key=${APIKey}` +
     `&part=snippet` +
     `&type=video` +
     `&maxResults=6` +
