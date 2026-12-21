@@ -11,7 +11,7 @@ The original goal of this website was to get better at coding! I started working
 I coded it in javascript, and the pages are in html. I've also coded all of this by hand, without the use of AI!
 
 ## Github repo navigation
-The commit count for this website is over 900 which I've rarely seen anywhere else so I must be doing something differently but it works for me! For the actual files, the main pages are in the root, but everything else is sorted into folders. The JS for the pages is stored in the "code" folder. Most of the files have universal.js connected to it, which just has all of the base stuff that needs to be on every page like cheat codes, settings, or easter eggs.
+The commit count for this website is almost 1100 which I've rarely seen anywhere else so I must be doing something differently but it works for me! (EDIT: It's because I didn't know integrated browser for VS Code existed, so whenever I needed to test something I would just push a commit). For the actual files, the main pages are in the root, but everything else is sorted into folders. The JS for the pages is stored in the "code" folder. Most of the files have universal.js connected to it, which just has all of the base stuff that needs to be on every page like cheat codes, settings, or easter eggs.
 
 The only languages I've used for the website are JavaScript, CSS, and HTML (does html even count as a language?). 
 Also Markdown ofc
@@ -47,26 +47,29 @@ python -m http.server 8000
 ## Easter eggs:
 One of the main bits of the site is the easter egg system. I've built it up over time, and now I'm at 20 total! Easter Eggs are things that you find in the site, and then a popup appears, taking you to the page! Here's a list of all of them so you get the idea:
 
-  -The bottom-right button\
-  -Use every available shortcut!\
-  -Go to every separate countdown!\
-  -Find the typo in the book reviews\
-  -Beat the easter egg game!\
-  -Visit a page that doesn't exist\
-  -Easter egg for getting them all!\
-  -Type the Konami code to unlock\
-  -Visit the site 25 times!\
-  -Type 42, the answer to everything\
-  -Find the egg in the notes page\
-  -Click on every link in the links\
-  -Read every page on the site! (41 total)\
-  -Find the original link to this page\
-  -Scroll to the end of the books\
-  -Archivist! Explore the forgotten pages\
-  -Gambling addict! Press random 25 times!\
-  -Free from Corporation Rim!\
-  -Visit every project on projects page!\
-  -Read the pages on the main tree
+-The bottom-right button\
+-Use every available shortcut!\
+-Go to every separate countdown!\
+-Find the typo in the book reviews\
+-Beat the easter egg game!\
+-Visit a page that doesn't exist\
+-Easter egg for getting them all!\
+-Type the Konami code to unlock\
+-Visit the site 25 times!\
+-Type 42, the answer to everything\
+-Find the egg in the notes page\
+-Click on every link in the links\
+-Read every page on the site! (50 total)\
+-Find the original link to this page\
+-Scroll to the end of the books\
+-Archivist! Explore the forgotten pages\
+-It should say soarin is stew pid instead\
+-Gambling addict! Press random 25 times!\
+-Free from Corporation Rim!\
+-Visit every project on projects page!\
+-Read the pages on the main tree\
+-Find the codeword by looking at the code!\
+-Check the countdowns page 100 times!
 
 Alternatively, you can type 132435 in the easter eggs page to unlock them all at once! The reset button is in the bottom right corner.
 
@@ -115,10 +118,10 @@ These arent attached for various reasons, but here's a list of all of them.\
 -The 404 Page\
 -Ideas\
 -The archive system\
--A broken guestbook\
 -404\
 -Conway's game of life\
 -A site template
+...And some others!
 
 ## Pixel art
 For this project, Ive done a few peices of pixel art, but the biggest one is the spinning globe on the main page. I wanted something like it. I couldnt find anything online so I manually drew every frame of the globe spinning so it looked right! There's a few errors here and there like misplaced pixels. Ill get around to fixing it eventually.\
