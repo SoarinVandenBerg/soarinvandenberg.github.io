@@ -47,6 +47,10 @@ body, button, input {
   margin: 0;
 }
 
+.commentText {
+  margin-bottom: 1em;
+}
+
 .buttonbox {
   display: flex;
   gap: 10px;
