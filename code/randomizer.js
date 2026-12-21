@@ -52,6 +52,7 @@ const allPages = [
   "https://soarinvandenberg.ca/videos/stuffmadehere",
   "https://soarinvandenberg.ca/videos/morelykert",
   "https://soarinvandenberg.ca/videos/vlogbrothers",
+  "https://soarinvandenberg.ca/videos/commentviewer",
 ];
 
 if (randomButton) {

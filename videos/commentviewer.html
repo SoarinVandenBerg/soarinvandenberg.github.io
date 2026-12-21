@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="icon" id="favicon" href="https://soarinvandenberg.ca/clutter/website_icon.png">
+    <title>Comment Viewer - Soarin's Website</title>
+    <link rel="stylesheet" href="../style.css">
+    <meta name="robots" content="noindex">
+  </head>
+  <body>
+    <p class="title">
+      Video Finder!
+    </p><br>
+    <p class="text">
+      <input class="searchbox" id="commentSearchBox" type="text" placeholder="Paste Video ID">
+    </p>
+      <p class="text" id="results">
+    <p class="text">
+      <button id="prevBtn"  class="eggButton"  style="display:none; left: 10px;"><--Prev</button>
+      <button id="nextBtn" class="eggButton" style="display:none; right:10px;">Next--></button>
+    </p>
+    <br><br><br>
+    <p class="text"><a href="https://soarinvandenberg.ca"><-- Exit</a></p>
+      <div class="background">
+      <div class="popup">
+      <p class="header">Easter Egg Found!</p>
+      <div class="buttonbox">
+        <button class="popupbuttons" id="eggPopupNo">Close</button>
+        <button class="popupbuttons" id="eggPopupYes">Go To Page</button>
+      </div></div></div>
+      <script>
+        window.prev = "https://soarinvandenberg.ca/links";
+      </script>
+      <script>
+        window.addEventListener("scroll", function() {
+        const scrolledTo = window.scrollY + window.innerHeight; 
+        const pageHeight = document.documentElement.scrollHeight;
+
+          if (scrolledTo >= pageHeight - 50) {
+            localStorage.setItem("read51", "true");
+          }
+        });
+      </script>
+      <script src="../code/offline.js"></script>
+      <script src="../code/universal.js"></script>
+      <script src="../code/shortcuts.js"></script>
+      <script src="commentviewer.js"></script>
+  </body>
+</html>
