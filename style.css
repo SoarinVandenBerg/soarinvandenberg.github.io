@@ -58,6 +58,10 @@ body, button, input {
   color: #00be00;
 }
 
+.commentText {
+  margin-bottom: 1em;
+}
+
 .eggButton {
   background: none;
   border: none;
