@@ -8,7 +8,7 @@
 const APIKey = "AIzaSyD1zP0euN0zVChL9i8rSumRRZmwIcRKywo";
 
 let nextPageToken = null;
-let PageToken = null;
+let prevPageToken = null;
 let lastVideoId = "";
 
 document.getElementById("commentSearchBox").addEventListener("keydown", async function(e) {
@@ -57,6 +57,10 @@ async function loadCommentsPage(pageToken) {
     if (index < sortedItems.length - 1) {
     commentDiv.style.marginBottom = "1em";
     }
+
+    const p = document.createElement("p");
+    p.classList.add("commentText");
+    p.textContent = text;
 
     commentDiv.appendChild(p);
     results.appendChild(commentDiv);
