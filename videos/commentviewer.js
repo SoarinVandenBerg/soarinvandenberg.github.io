@@ -49,14 +49,21 @@ async function loadCommentsPage(pageToken) {
   const results = document.getElementById("results");
   results.innerHTML = "";
 
-  sortedItems.forEach(item => {
+  sortedItems.forEach((item, index) => {
     const text = item.snippet.topLevelComment.snippet.textOriginal;
+
+    const commentDiv = document.createElement("div");
+    commentDiv.classList.add("notes");
+    if (index < sortedItems.length - 1) {
+    commentDiv.style.marginBottom = "1em";
+    }
 
     const p = document.createElement("p");
     p.classList.add("commentText");
     p.textContent = text;
 
-    results.appendChild(p);
+    commentDiv.appendChild(p);
+    results.appendChild(commentDiv);
   });
 
   document.getElementById("nextBtn").style.display = nextPageToken ? "inline-block" : "none";
