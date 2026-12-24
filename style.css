@@ -191,10 +191,11 @@ p {
   margin: 0;
 }
 
-.title-bold {
-  font-size: 40px;
+.noTextLimit {
+  font-size: 14px;
   margin: 0;
-  font-weight: bold;
+  z-index: 1;
+  position: relative;
 }
 
 .text {
