@@ -1,4 +1,4 @@
-let totalEggs = 22;
+let totalEggs = 23;
 let foundEggs = 0;
 
 if (localStorage.getItem("egg1Found")) foundEggs++;
