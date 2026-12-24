@@ -29,6 +29,12 @@ body, button, input {
   image-rendering: pixelated;
 }
 
+.buttonbox { /* easter egg popups */
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
 .background {
   position: fixed;
   inset: 0;
@@ -39,7 +45,7 @@ body, button, input {
   align-items: center;
 }
 
-.countdownDigits {
+.countdownDigits { /* the seperate countdown pages */
   display: flex;
   justify-content: center;
   align-items: center;
@@ -47,18 +53,12 @@ body, button, input {
   margin: 0;
 }
 
-.buttonbox {
-  display: flex;
-  gap: 10px;
-  margin-top: 15px;
-}
-
-.countdown {
+.countdown { /* normal countdowns */
   font-size: 30px;
   color: #00be00;
 }
 
-.eggButton {
+.eggButton { /* for buttons that look like normal text */
   background: none;
   border: none;
   padding: 0;
@@ -67,12 +67,6 @@ body, button, input {
   font: inherit;
   cursor: pointer;
   font-size: 14px;
-}
-
-.pagesEgg:hover {
-  font-size: 14px;
-  margin: 0;
-  color: white;
 }
 
 .eggButton:hover {
@@ -85,7 +79,7 @@ body, button, input {
   src: url('clutter/DepartureMono-Regular.otf') format('opentype');
 }
 
-.fullCounts {
+.fullCounts { /* the seperate countdown pages */
   font-size: clamp(20px, 50vw, 150px);
   text-align: center;
   color: #00be00;
@@ -131,12 +125,6 @@ iframe {
   text-align: center;
   padding: 20px;
   width: 250px;
-}
-
-.pagesEgg {
-  font-size: 14px;
-  margin: 0;
-  color: black;
 }
 
 .popupbuttons {
@@ -276,18 +264,6 @@ body.rogue-theme .countdown {
 body.rogue-theme .eggButton:hover {
   color: #780606;
   font-size: 14px;
-}
-
-body.rogue-theme .pagesEgg {
-  font-size: 14px;
-  margin: 0;
-  color: #0a0000;
-}
-
-body.rogue-theme .pagesEgg:hover {
-  font-size: 14px;
-  margin: 0;
-  color: #ff3333;
 }
 
 body.rogue-theme .fullCounts {
