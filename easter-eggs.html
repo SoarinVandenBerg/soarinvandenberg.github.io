@@ -33,6 +33,37 @@
         <button class="popupbuttons" id="eggPopupNo">Close</button>
         <button class="popupbuttons" id="eggPopupYes">Go To Page</button>
       </div></div></div>
+      <div class="verify">
+      <div class="popup">
+      <p class="header">WARNING:</p>
+      <p class="mobilewarning">This page REALLY isn't optimized for mobile users. Like half the stuff doesn't work, proceed with caution!</p>
+      <div class="buttonbox">
+        <button class="popupbuttons no" id="eggPopupNo">Exit</button>
+        <button class="popupbuttons yes" id="eggPopupYes">Continue</button>
+      </div></div></div>
+      <script>
+        document.addEventListener("DOMContentLoaded", () => {
+        const ua = navigator.userAgent;
+
+        const isIOS = /iPhone/i.test(ua);
+
+          if (isIOS) {
+            const overlay = document.querySelector(".verify");
+            const yesBtn = document.querySelector(".yes");
+            const noBtn = document.querySelector(".no");
+
+            overlay.style.display = "flex";
+
+            yesBtn.onclick = () => {
+              overlay.style.display = "none";
+            };
+            noBtn.onclick = () => {
+              overlay.style.display = "none";
+              window.location.href = "https://www.google.com/";
+              };
+            }
+          });
+      </script>
       <script>
         window.addEventListener("scroll", function() {
         const scrolledTo = window.scrollY + window.innerHeight; 
