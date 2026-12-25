@@ -85,18 +85,18 @@ body, button, input {
   color: #00be00;
 }
 
-#globe {
+#globe { /* the main globe on the index */
   width: 290px;
   image-rendering: pixelated;
 }
 
-.game-sprite {
+.game-sprite { /* egg game sprite! */
   position: fixed;
   z-index: 999999 !important;
   pointer-events: auto;
 }
 
-.header {
+.header { /* a header */
   font-size: 20px;
   margin: 0;
 }
@@ -105,7 +105,7 @@ iframe {
   margin-right: 20px;
 }
 
-.mobilewarning {
+.mobilewarning { /* for the warnings on the index and easter egg pages */
   font-size: 14px;
   margin: 0;
   max-width: 600px;
@@ -113,12 +113,12 @@ iframe {
   position: relative;
 }
 
-.notes {
+.notes { /* for the notes pages! */
   border: 2px solid #00be00;
   border-radius: 4px;
 }
 
-.popup {
+.popup { /* easter egg popup div */
   background: black;
   border: 2px solid #00be00;
   border-radius: 4px;
@@ -127,7 +127,7 @@ iframe {
   width: 250px;
 }
 
-.popupbuttons {
+.popupbuttons { /* buttons for easter egg popup */
   flex: 1;
   padding: 10px;
   background: black;
@@ -138,7 +138,7 @@ iframe {
   cursor: pointer;
 }
 
-.activatedpopupbuttons {
+.activatedpopupbuttons { /* currently unused but will be used for settings page! */
   flex: 1;
   padding: 10px;
   background: #00be00;
@@ -147,11 +147,6 @@ iframe {
   border-radius: 4px;
   font-family: 'Departure Mono', monospace;
   cursor: pointer;
-}
-
-.pages {
-  font-size: 14px;
-  margin: 0;
 }
 
 p {
